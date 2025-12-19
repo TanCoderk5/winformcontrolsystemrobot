@@ -1,0 +1,15 @@
+[06:55:45.783] [INFO] Child forms will be loaded on demand
+[06:55:45.793] [OK] Main Panel initialized
+[06:55:45.796] [INFO] Connected to: TCP 192.168.1.150:1502 (Slave 1)
+[06:55:47.289] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[06:55:47.347] [INFO] Auto Pilot initialized
+[06:57:16.095] [DEBUG] Switched to tab: 🎮 MANUAL
+[06:57:16.179] [INFO] Motor scales applied: M1:1.00 M2:1.00 M3:1.25 M4:1.00
+[06:57:16.180] [INFO] Manual Control initialized
+[06:57:30.761] [DEBUG] Switched to tab: 📡 SENSORS
+[06:57:30.838] [INFO] Sensor Monitor initialized
+[06:57:39.072] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[06:58:40.901] [ERROR] Read error: Unable to read data from the transport connection: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+[06:58:44.943] [ERROR] Read error: Unable to read data from the transport connection: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+[06:58:46.997] [ERROR] Motor Error: SetMotor error: Unable to read data from the transport connection: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+[06:58:47.003] [INFO] Main Panel closing...

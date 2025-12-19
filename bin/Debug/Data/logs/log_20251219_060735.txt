@@ -1,0 +1,162 @@
+[06:07:35.562] [INFO] Child forms will be loaded on demand
+[06:07:35.570] [OK] Main Panel initialized
+[06:07:35.574] [INFO] Connected to: TCP 192.168.1.150:1502 (Slave 1)
+[06:07:36.829] [DEBUG] Switched to tab: 🎮 MANUAL
+[06:07:36.917] [INFO] Motor scales applied: M1:1.00 M2:1.00 M3:1.25 M4:1.00
+[06:07:36.918] [INFO] Manual Control initialized
+[06:08:00.706] [DEBUG] Switched to tab: 📡 SENSORS
+[06:08:00.769] [INFO] Sensor Monitor initialized
+[06:08:03.380] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[06:08:03.436] [INFO] Auto Pilot initialized
+[06:08:05.065] [DEBUG] Switched to tab: ⚙️ CONFIG
+[06:08:06.163] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[06:08:07.173] [DEBUG] Switched to tab: 📡 SENSORS
+[06:08:12.952] [INFO] Statistics reset
+[06:08:15.483] [DEBUG] Switched to tab: 🎮 MANUAL
+[06:08:59.939] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[06:08:59.956] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:01.413] [DEBUG] Motor: M1=-200 M2=-200 M3=-250 M4=-200
+[06:09:01.461] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:01.943] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:02.344] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[06:09:02.413] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:03.249] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[06:09:03.308] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:03.725] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[06:09:03.764] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:03.882] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[06:09:03.967] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:04.057] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[06:09:04.107] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:05.140] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[06:09:06.017] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:07.355] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[06:09:07.417] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:07.621] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[06:09:07.687] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:07.971] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[06:09:08.054] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:08.169] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[06:09:08.219] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:08.316] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[06:09:08.400] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:08.467] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[06:09:08.609] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:08.718] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[06:09:08.805] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:08.884] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[06:09:08.966] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:09.893] [DEBUG] Motor: M1=-200 M2=-200 M3=-250 M4=-200
+[06:09:10.364] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:11.479] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:12.379] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[06:09:12.790] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:15.431] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[06:09:16.130] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:17.212] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[06:09:17.264] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:17.428] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[06:09:19.156] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:19.353] [DEBUG] Motor: M1=-200 M2=-200 M3=-250 M4=-200
+[06:09:22.089] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:22.426] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[06:09:22.460] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:23.348] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[06:09:23.538] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:23.701] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[06:09:23.838] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:23.958] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[06:09:24.067] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:24.170] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[06:09:24.255] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:24.607] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[06:09:24.757] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:24.896] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[06:09:25.007] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:25.121] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[06:09:25.197] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:25.311] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[06:09:25.352] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:25.450] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[06:09:25.571] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:25.642] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[06:09:25.751] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:25.845] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[06:09:25.950] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:27.092] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[06:09:27.113] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:27.129] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[06:09:27.137] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:27.161] [DEBUG] Motor: M1=-200 M2=-200 M3=-250 M4=-200
+[06:09:27.266] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:27.609] [DEBUG] Motor: M1=-200 M2=-200 M3=-250 M4=-200
+[06:09:27.756] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:29.094] [DEBUG] Motor: M1=-200 M2=-200 M3=-250 M4=-200
+[06:09:29.144] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:29.210] [DEBUG] Motor: M1=-200 M2=-200 M3=-250 M4=-200
+[06:09:29.229] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:29.266] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[06:09:29.287] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:32.379] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[06:09:32.573] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:34.594] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[06:09:34.612] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:34.636] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[06:09:34.767] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:35.037] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[06:09:35.330] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:36.686] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[06:09:36.826] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:37.205] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[06:09:37.470] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:40.702] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[06:09:40.778] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:41.132] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[06:09:41.221] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:41.332] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[06:09:41.376] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:41.485] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[06:09:41.534] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:41.632] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[06:09:41.681] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:41.754] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[06:09:41.805] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:41.876] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[06:09:41.954] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:42.026] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[06:09:42.081] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:42.169] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[06:09:42.235] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:42.310] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[06:09:42.407] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:43.813] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[06:09:43.890] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:09:47.595] [DEBUG] Switched to tab: 📡 SENSORS
+[06:09:59.103] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[06:10:10.249] [INFO] Mode changed to: OBSTACLE_AVOIDANCE
+[06:11:59.117] [ERROR] ReadTimer error: Unable to read data from the transport connection: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+[06:12:00.044] [ERROR] Read error: Response was not of expected transaction ID. Expected 6479, received 6478.
+[06:12:01.031] [ERROR] ReadTimer error: Response was not of expected transaction ID. Expected 6481, received 6480.
+[06:12:02.025] [ERROR] Read error: Response was not of expected transaction ID. Expected 6483, received 6482.
+[06:12:03.038] [ERROR] ReadTimer error: Response was not of expected transaction ID. Expected 6485, received 6484.
+[06:12:04.034] [ERROR] Read error: Response was not of expected transaction ID. Expected 6487, received 6486.
+[06:12:05.030] [ERROR] ReadTimer error: Response was not of expected transaction ID. Expected 6489, received 6488.
+[06:12:06.025] [ERROR] Read error: Response was not of expected transaction ID. Expected 6491, received 6490.
+[06:12:07.037] [ERROR] ReadTimer error: Response was not of expected transaction ID. Expected 6493, received 6492.
+[06:12:08.021] [ERROR] Read error: Response was not of expected transaction ID. Expected 6495, received 6494.
+[06:12:09.035] [ERROR] ReadTimer error: Response was not of expected transaction ID. Expected 6497, received 6496.
+[06:12:10.031] [ERROR] Read error: Response was not of expected transaction ID. Expected 6499, received 6498.
+[06:12:11.032] [ERROR] ReadTimer error: Response was not of expected transaction ID. Expected 6501, received 6500.
+[06:12:12.018] [ERROR] Read error: Response was not of expected transaction ID. Expected 6503, received 6502.
+[06:12:13.029] [ERROR] ReadTimer error: Response was not of expected transaction ID. Expected 6505, received 6504.
+[06:12:14.037] [ERROR] Read error: Response was not of expected transaction ID. Expected 6507, received 6506.
+[06:12:15.029] [ERROR] ReadTimer error: Response was not of expected transaction ID. Expected 6509, received 6508.
+[06:12:16.025] [ERROR] Read error: Response was not of expected transaction ID. Expected 6511, received 6510.
+[06:12:17.024] [ERROR] ReadTimer error: Response was not of expected transaction ID. Expected 6513, received 6512.
+[06:12:18.023] [ERROR] Read error: Response was not of expected transaction ID. Expected 6515, received 6514.
+[06:12:19.020] [ERROR] ReadTimer error: Response was not of expected transaction ID. Expected 6517, received 6516.
+[06:12:19.920] [ERROR] Motor Error: SetMotor error: Maximum amount of data 127 registers.
+Parameter name: NumberOfPoints
+[06:12:19.922] [INFO] Main Panel closing...
+[06:12:20.039] [ERROR] Read error: Received response with unexpected Function Code. Expected 4, received 16.
+[06:12:21.020] [ERROR] ReadTimer error: Response was not of expected transaction ID. Expected 6522, received 6521.

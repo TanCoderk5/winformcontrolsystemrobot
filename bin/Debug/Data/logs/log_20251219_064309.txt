@@ -1,0 +1,30 @@
+[06:43:09.694] [INFO] Child forms will be loaded on demand
+[06:43:09.705] [OK] Main Panel initialized
+[06:43:09.709] [INFO] Connected to: TCP 192.168.1.150:1502 (Slave 1)
+[06:43:10.711] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[06:43:10.769] [INFO] Auto Pilot initialized
+[06:43:40.039] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:43:40.050] [INFO] Main Panel closing...
+[06:43:40.145] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:43:40.176] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:43:40.249] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:43:40.357] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:43:40.468] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:43:40.569] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:43:40.682] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:43:40.788] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:43:40.900] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:43:41.004] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:43:41.124] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:43:41.235] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:43:41.351] [ERROR] ReadTimer error: Not connected
+[06:43:41.449] [ERROR] ReadTimer error: Not connected
+[06:43:41.555] [ERROR] ReadTimer error: Not connected
+[06:43:41.660] [ERROR] ReadTimer error: Not connected
+[06:43:41.770] [ERROR] ReadTimer error: Not connected
+[06:43:41.878] [ERROR] ReadTimer error: Not connected
+[06:43:41.986] [ERROR] ReadTimer error: Not connected
+[06:43:42.095] [ERROR] ReadTimer error: Not connected
+[06:43:42.205] [ERROR] ReadTimer error: Not connected
+[06:43:42.314] [ERROR] ReadTimer error: Not connected
+[06:43:42.431] [ERROR] ReadTimer error: Not connected

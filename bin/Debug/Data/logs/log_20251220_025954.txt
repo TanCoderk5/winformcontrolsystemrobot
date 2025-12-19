@@ -1,0 +1,128 @@
+[02:59:54.485] [INFO] Child forms will be loaded on demand
+[02:59:54.493] [OK] Main Panel initialized
+[02:59:54.502] [INFO] Connected to: TCP 192.168.1.150:1502 (Slave 1)
+[02:59:56.280] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[02:59:56.344] [INFO] Auto Pilot initialized
+[02:59:57.410] [DEBUG] Switched to tab: ⚙️ CONFIG
+[02:59:58.339] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[03:00:32.508] [ERROR] ReadTimer error: Unable to read data from the transport connection: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+[03:00:34.516] [ERROR] ReadTimer error: Unable to read data from the transport connection: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+[03:00:36.530] [ERROR] ReadTimer error: Unable to read data from the transport connection: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+[03:00:38.540] [ERROR] ReadTimer error: Unable to read data from the transport connection: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+[03:00:40.579] [ERROR] Motor Error: SetMotor error: Unable to read data from the transport connection: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+[03:00:40.593] [INFO] Main Panel closing...
+[03:00:42.301] [ERROR] ReadTimer error: Unable to read data from the transport connection: A blocking operation was interrupted by a call to WSACancelBlockingCall.
+[03:00:42.319] [ERROR] ReadTimer error: Not connected
+[03:00:42.329] [ERROR] ReadTimer error: Not connected
+[03:00:42.338] [ERROR] ReadTimer error: Not connected
+[03:00:42.345] [ERROR] ReadTimer error: Not connected
+[03:00:42.350] [ERROR] ReadTimer error: Not connected
+[03:00:42.362] [ERROR] ReadTimer error: Not connected
+[03:00:42.372] [ERROR] ReadTimer error: Not connected
+[03:00:42.381] [ERROR] ReadTimer error: Not connected
+[03:00:42.389] [ERROR] ReadTimer error: Not connected
+[03:00:42.396] [ERROR] ReadTimer error: Not connected
+[03:00:42.408] [ERROR] ReadTimer error: Not connected
+[03:00:42.419] [ERROR] ReadTimer error: Not connected
+[03:00:42.430] [ERROR] ReadTimer error: Not connected
+[03:00:42.441] [ERROR] ReadTimer error: Not connected
+[03:00:42.453] [ERROR] ReadTimer error: Not connected
+[03:00:42.464] [ERROR] ReadTimer error: Not connected
+[03:00:42.474] [ERROR] ReadTimer error: Not connected
+[03:00:42.485] [ERROR] ReadTimer error: Not connected
+[03:00:42.495] [ERROR] ReadTimer error: Not connected
+[03:00:42.505] [ERROR] ReadTimer error: Not connected
+[03:00:42.514] [ERROR] ReadTimer error: Not connected
+[03:00:42.525] [ERROR] ReadTimer error: Not connected
+[03:00:42.536] [ERROR] ReadTimer error: Not connected
+[03:00:42.548] [ERROR] ReadTimer error: Not connected
+[03:00:42.564] [ERROR] ReadTimer error: Not connected
+[03:00:42.577] [ERROR] ReadTimer error: Not connected
+[03:00:42.581] [ERROR] ReadTimer error: Not connected
+[03:00:42.594] [ERROR] ReadTimer error: Not connected
+[03:00:42.602] [ERROR] ReadTimer error: Not connected
+[03:00:42.610] [ERROR] ReadTimer error: Not connected
+[03:00:42.620] [ERROR] ReadTimer error: Not connected
+[03:00:42.631] [ERROR] ReadTimer error: Not connected
+[03:00:42.641] [ERROR] ReadTimer error: Not connected
+[03:00:42.673] [ERROR] ReadTimer error: Not connected
+[03:00:42.687] [ERROR] ReadTimer error: Not connected
+[03:00:42.659] [ERROR] ReadTimer error: Not connected
+[03:00:42.704] [ERROR] ReadTimer error: Not connected
+[03:00:42.720] [ERROR] ReadTimer error: Not connected
+[03:00:42.732] [ERROR] ReadTimer error: Not connected
+[03:00:42.756] [ERROR] ReadTimer error: Not connected
+[03:00:42.772] [ERROR] ReadTimer error: Not connected
+[03:00:42.782] [ERROR] ReadTimer error: Not connected
+[03:00:42.799] [ERROR] ReadTimer error: Not connected
+[03:00:42.814] [ERROR] ReadTimer error: Not connected
+[03:00:42.830] [ERROR] ReadTimer error: Not connected
+[03:00:42.851] [ERROR] ReadTimer error: Not connected
+[03:00:42.866] [ERROR] ReadTimer error: Not connected
+[03:00:42.888] [ERROR] ReadTimer error: Not connected
+[03:00:42.901] [ERROR] ReadTimer error: Not connected
+[03:00:42.924] [ERROR] ReadTimer error: Not connected
+[03:00:42.944] [ERROR] ReadTimer error: Not connected
+[03:00:42.976] [ERROR] ReadTimer error: Not connected
+[03:00:42.935] [ERROR] ReadTimer error: Not connected
+[03:00:43.004] [ERROR] ReadTimer error: Not connected
+[03:00:43.014] [ERROR] ReadTimer error: Not connected
+[03:00:43.023] [ERROR] ReadTimer error: Not connected
+[03:00:43.032] [ERROR] ReadTimer error: Not connected
+[03:00:43.040] [ERROR] ReadTimer error: Not connected
+[03:00:43.047] [ERROR] ReadTimer error: Not connected
+[03:00:43.056] [ERROR] ReadTimer error: Not connected
+[03:00:43.064] [ERROR] ReadTimer error: Not connected
+[03:00:43.072] [ERROR] ReadTimer error: Not connected
+[03:00:43.081] [ERROR] ReadTimer error: Not connected
+[03:00:43.090] [ERROR] ReadTimer error: Not connected
+[03:00:43.098] [ERROR] ReadTimer error: Not connected
+[03:00:43.105] [ERROR] ReadTimer error: Not connected
+[03:00:43.113] [ERROR] ReadTimer error: Not connected
+[03:00:43.121] [ERROR] ReadTimer error: Not connected
+[03:00:43.132] [ERROR] ReadTimer error: Not connected
+[03:00:43.139] [ERROR] ReadTimer error: Not connected
+[03:00:43.144] [ERROR] ReadTimer error: Not connected
+[03:00:43.150] [ERROR] ReadTimer error: Not connected
+[03:00:43.160] [ERROR] ReadTimer error: Not connected
+[03:00:43.169] [ERROR] ReadTimer error: Not connected
+[03:00:43.177] [ERROR] ReadTimer error: Not connected
+[03:00:43.186] [ERROR] ReadTimer error: Not connected
+[03:00:43.193] [ERROR] ReadTimer error: Not connected
+[03:00:43.202] [ERROR] ReadTimer error: Not connected
+[03:00:43.209] [ERROR] ReadTimer error: Not connected
+[03:00:43.220] [ERROR] ReadTimer error: Not connected
+[03:00:43.229] [ERROR] ReadTimer error: Not connected
+[03:00:43.239] [ERROR] ReadTimer error: Not connected
+[03:00:43.248] [ERROR] ReadTimer error: Not connected
+[03:00:43.260] [ERROR] ReadTimer error: Not connected
+[03:00:43.269] [ERROR] ReadTimer error: Not connected
+[03:00:43.278] [ERROR] ReadTimer error: Not connected
+[03:00:43.309] [ERROR] ReadTimer error: Not connected
+[03:00:43.318] [ERROR] ReadTimer error: Not connected
+[03:00:43.403] [ERROR] ReadTimer error: Not connected
+[03:00:43.516] [ERROR] ReadTimer error: Not connected
+[03:00:43.624] [ERROR] ReadTimer error: Not connected
+[03:00:43.730] [ERROR] ReadTimer error: Not connected
+[03:00:43.840] [ERROR] ReadTimer error: Not connected
+[03:00:43.948] [ERROR] ReadTimer error: Not connected
+[03:00:44.058] [ERROR] ReadTimer error: Not connected
+[03:00:44.172] [ERROR] ReadTimer error: Not connected
+[03:00:44.281] [ERROR] ReadTimer error: Not connected
+[03:00:44.388] [ERROR] ReadTimer error: Not connected
+[03:00:44.495] [ERROR] ReadTimer error: Not connected
+[03:00:44.609] [ERROR] ReadTimer error: Not connected
+[03:00:44.711] [ERROR] ReadTimer error: Not connected
+[03:00:44.828] [ERROR] ReadTimer error: Not connected
+[03:00:44.931] [ERROR] ReadTimer error: Not connected
+[03:00:45.056] [ERROR] ReadTimer error: Not connected
+[03:00:45.178] [ERROR] ReadTimer error: Not connected
+[03:00:45.284] [ERROR] ReadTimer error: Not connected
+[03:00:45.386] [ERROR] ReadTimer error: Not connected
+[03:00:45.501] [ERROR] ReadTimer error: Not connected
+[03:00:45.604] [ERROR] ReadTimer error: Not connected
+[03:00:45.717] [ERROR] ReadTimer error: Not connected
+[03:00:45.822] [ERROR] ReadTimer error: Not connected
+[03:00:45.941] [ERROR] ReadTimer error: Not connected
+[03:00:46.045] [ERROR] ReadTimer error: Not connected
+[03:00:46.156] [ERROR] ReadTimer error: Not connected

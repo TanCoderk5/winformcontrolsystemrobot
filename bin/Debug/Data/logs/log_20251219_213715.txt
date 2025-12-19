@@ -1,0 +1,64 @@
+[21:37:15.082] [INFO] Child forms will be loaded on demand
+[21:37:15.088] [OK] Main Panel initialized
+[21:37:15.094] [INFO] Connected to: TCP 192.168.1.150:1502 (Slave 1)
+[21:37:17.353] [DEBUG] Switched to tab: 🎮 MANUAL
+[21:37:17.475] [INFO] Motor scales applied: M1:1.00 M2:1.00 M3:1.25 M4:1.00
+[21:37:17.478] [INFO] Manual Control initialized
+[21:38:01.257] [DEBUG] Switched to tab: 📡 SENSORS
+[21:38:01.377] [INFO] Sensor Monitor initialized
+[21:38:05.921] [DEBUG] Switched to tab: 🎮 MANUAL
+[21:38:07.237] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[21:38:08.156] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:38:08.482] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[21:38:08.753] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:38:09.027] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[21:38:09.088] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:38:09.563] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[21:38:10.190] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:38:10.668] [DEBUG] Motor: M1=-200 M2=-200 M3=-250 M4=-200
+[21:38:11.508] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:38:11.941] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[21:38:12.657] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:38:12.863] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[21:38:13.003] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:38:13.081] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[21:38:13.190] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:38:13.275] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[21:38:13.370] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:38:13.441] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[21:38:13.533] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:38:13.603] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[21:38:13.714] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:38:13.775] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[21:38:13.871] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:38:14.408] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[21:38:14.518] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:38:14.623] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[21:38:14.679] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:38:14.768] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[21:38:14.850] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:38:14.927] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[21:38:15.022] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:38:15.095] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[21:38:15.214] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:38:15.277] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[21:38:15.378] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:38:15.443] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[21:38:15.543] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:38:16.178] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:38:16.981] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[21:38:17.073] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:38:17.160] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[21:38:19.536] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:38:20.300] [DEBUG] Switched to tab: 📡 SENSORS
+[21:38:24.188] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[21:38:24.276] [INFO] Auto Pilot initialized
+[21:38:26.927] [DEBUG] Switched to tab: 📡 SENSORS
+[21:38:31.607] [DEBUG] Switched to tab: ⚙️ CONFIG
+[21:38:45.171] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[21:38:47.850] [DEBUG] Switched to tab: 📡 SENSORS
+[21:39:20.633] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[21:39:41.014] [ERROR] ReadTimer error: Unable to read data from the transport connection: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+[21:39:43.048] [ERROR] Motor Error: SetMotor error: Unable to read data from the transport connection: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+[21:39:43.056] [INFO] Main Panel closing...
+[21:39:45.888] [ERROR] ReadTimer error: Unable to read data from the transport connection: A blocking operation was interrupted by a call to WSACancelBlockingCall.

@@ -1,0 +1,39 @@
+[03:14:31.075] [INFO] Child forms will be loaded on demand
+[03:14:31.082] [OK] Main Panel initialized
+[03:14:31.083] [INFO] Connected to: TCP 192.168.1.150:1502 (Slave 1)
+[03:14:32.221] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[03:14:32.312] [INFO] Auto Pilot initialized
+[03:14:45.748] [ERROR] ReadTimer error: Unable to read data from the transport connection: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+[03:14:47.568] [ERROR] ReadTimer error: Unable to read data from the transport connection: A blocking operation was interrupted by a call to WSACancelBlockingCall.
+[03:14:47.576] [ERROR] ReadTimer error: Not connected
+[03:14:47.585] [ERROR] ReadTimer error: Not connected
+[03:14:47.593] [ERROR] ReadTimer error: Not connected
+[03:14:47.600] [ERROR] ReadTimer error: Not connected
+[03:14:47.608] [ERROR] ReadTimer error: Not connected
+[03:14:47.615] [ERROR] ReadTimer error: Not connected
+[03:14:47.624] [ERROR] ReadTimer error: Not connected
+[03:14:47.635] [ERROR] ReadTimer error: Not connected
+[03:14:47.643] [ERROR] ReadTimer error: Not connected
+[03:14:47.652] [ERROR] ReadTimer error: Not connected
+[03:14:47.662] [ERROR] ReadTimer error: Not connected
+[03:14:47.778] [ERROR] ReadTimer error: Not connected
+[03:14:47.804] [ERROR] ReadTimer error: Not connected
+[03:14:47.824] [ERROR] ReadTimer error: Not connected
+[03:14:47.848] [ERROR] ReadTimer error: Not connected
+[03:14:47.864] [ERROR] ReadTimer error: Not connected
+[03:14:47.880] [ERROR] ReadTimer error: Not connected
+[03:14:47.899] [ERROR] ReadTimer error: Not connected
+[03:14:47.917] [ERROR] ReadTimer error: Not connected
+[03:14:47.934] [ERROR] ReadTimer error: Not connected
+[03:14:47.946] [ERROR] ReadTimer error: Not connected
+[03:14:47.964] [ERROR] ReadTimer error: Not connected
+[03:14:47.978] [ERROR] ReadTimer error: Not connected
+[03:14:47.991] [ERROR] ReadTimer error: Not connected
+[03:14:48.001] [ERROR] ReadTimer error: Not connected
+[03:14:48.010] [ERROR] ReadTimer error: Not connected
+[03:14:48.025] [ERROR] ReadTimer error: Not connected
+[03:14:48.036] [ERROR] ReadTimer error: Not connected
+[03:14:48.045] [ERROR] ReadTimer error: Not connected
+[03:14:48.057] [ERROR] ReadTimer error: Not connected
+[03:14:48.068] [ERROR] ReadTimer error: Not connected
+[03:14:48.085] [ERROR] ReadTimer error: Not connected

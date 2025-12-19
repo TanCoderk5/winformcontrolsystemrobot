@@ -1,0 +1,3 @@
+[14:44:48.643] [INFO] Application started
+[14:44:48.655] [INFO] Log file: C:\ROTBOT CAR\RobotControlSystem\bin\Debug\Data\logs\log_20251219_144448.txt
+[14:44:48.663] [INFO] Found 5 COM port(s)

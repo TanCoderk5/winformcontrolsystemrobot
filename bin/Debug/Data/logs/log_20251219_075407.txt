@@ -1,0 +1,203 @@
+[07:54:07.931] [INFO] Child forms will be loaded on demand
+[07:54:07.938] [OK] Main Panel initialized
+[07:54:07.944] [INFO] Connected to: TCP 192.168.1.150:1502 (Slave 1)
+[07:54:08.622] [DEBUG] Switched to tab: 🎮 MANUAL
+[07:54:08.725] [INFO] Motor scales applied: M1:1.00 M2:1.00 M3:1.25 M4:1.00
+[07:54:08.732] [INFO] Manual Control initialized
+[07:54:21.732] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[07:54:21.815] [INFO] Auto Pilot initialized
+[07:54:27.597] [DEBUG] Switched to tab: 📡 SENSORS
+[07:54:27.673] [INFO] Sensor Monitor initialized
+[07:54:29.029] [DEBUG] Switched to tab: 🎮 MANUAL
+[07:54:46.675] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[07:54:46.879] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:54:47.209] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[07:54:47.307] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:54:49.052] [DEBUG] Motor: M1=110 M2=110 M3=137 M4=110
+[07:54:50.623] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:54:52.242] [DEBUG] Motor: M1=110 M2=110 M3=137 M4=110
+[07:54:53.031] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:54:53.778] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[07:54:54.100] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:54:54.342] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[07:54:54.663] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:54:54.930] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[07:54:55.042] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:54:55.124] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[07:54:55.216] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:54:55.313] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[07:54:55.420] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:54:55.508] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[07:54:55.614] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:54:56.104] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[07:54:56.199] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:54:56.316] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[07:54:56.379] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:54:56.870] [DEBUG] Motor: M1=110 M2=110 M3=137 M4=110
+[07:54:57.304] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:00.519] [DEBUG] Motor: M1=130 M2=130 M3=162 M4=130
+[07:55:00.637] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:00.679] [DEBUG] Motor: M1=130 M2=130 M3=162 M4=130
+[07:55:00.855] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:03.020] [DEBUG] Motor: M1=152 M2=152 M3=190 M4=152
+[07:55:05.584] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:07.626] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:12.068] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:12.495] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:12.609] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:12.815] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:12.912] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:13.143] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:13.216] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:13.267] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:13.267] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:13.783] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:13.937] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:14.268] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:14.317] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:14.415] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:14.476] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:14.571] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:14.621] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:14.715] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:14.763] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:14.828] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:14.905] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:14.969] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:15.050] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:15.649] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[07:55:15.735] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:15.956] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[07:55:16.035] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:16.130] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[07:55:16.196] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:16.260] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[07:55:16.324] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:16.736] [DEBUG] Motor: M1=-255 M2=-255 M3=-255 M4=-255
+[07:55:16.822] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:17.342] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:17.403] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:17.507] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:17.563] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:17.661] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:17.699] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:17.783] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:17.830] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:17.941] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:17.989] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:18.037] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:18.872] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:19.477] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:19.572] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:20.144] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:20.234] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:20.736] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:20.832] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:21.087] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:21.167] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:21.278] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:21.328] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:21.406] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:21.486] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:21.570] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:21.629] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:21.732] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:21.787] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:21.885] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:21.942] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:22.683] [DEBUG] Motor: M1=-255 M2=-255 M3=-255 M4=-255
+[07:55:22.729] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:22.826] [DEBUG] Motor: M1=-255 M2=-255 M3=-255 M4=-255
+[07:55:22.898] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:23.049] [DEBUG] Motor: M1=-255 M2=-255 M3=-255 M4=-255
+[07:55:23.064] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:23.159] [DEBUG] Motor: M1=-255 M2=-255 M3=-255 M4=-255
+[07:55:23.222] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:23.286] [DEBUG] Motor: M1=-255 M2=-255 M3=-255 M4=-255
+[07:55:23.370] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:23.641] [DEBUG] Motor: M1=-255 M2=-255 M3=-255 M4=-255
+[07:55:23.751] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:23.825] [DEBUG] Motor: M1=-255 M2=-255 M3=-255 M4=-255
+[07:55:23.927] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:24.114] [DEBUG] Motor: M1=-255 M2=-255 M3=-255 M4=-255
+[07:55:24.193] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:24.305] [DEBUG] Motor: M1=-255 M2=-255 M3=-255 M4=-255
+[07:55:24.403] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:27.692] [DEBUG] Motor: M1=-255 M2=-255 M3=-255 M4=-255
+[07:55:27.933] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:28.236] [DEBUG] Motor: M1=-255 M2=-255 M3=-255 M4=-255
+[07:55:28.428] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:28.784] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[07:55:28.961] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:29.473] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[07:55:29.693] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:29.938] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[07:55:30.217] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:30.425] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[07:55:31.144] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:32.663] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:33.890] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:34.128] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:34.320] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:34.496] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:34.672] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:34.880] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:35.023] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:35.193] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:35.313] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:35.439] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:35.554] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:35.663] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:35.775] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:35.897] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:35.962] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:36.090] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:36.187] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:36.318] [DEBUG] Motor: M1=255 M2=255 M3=255 M4=255
+[07:55:36.433] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:59.083] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:55:59.090] [INFO] Main Panel closing...
+[07:55:59.211] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:55:59.255] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:55:59.282] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:55:59.294] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:55:59.355] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:55:59.359] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:55:59.516] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:55:59.531] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:55:59.576] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:55:59.586] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:55:59.692] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:55:59.702] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:55:59.825] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:55:59.831] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:55:59.919] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:55:59.927] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:56:00.037] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:56:00.048] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:56:00.165] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:56:00.173] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:56:00.235] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:56:00.241] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:56:00.370] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:56:00.377] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:56:00.473] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:56:00.479] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:56:00.587] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:56:00.596] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:56:00.696] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:56:00.704] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:56:00.814] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:56:00.819] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:56:00.911] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:56:00.920] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:56:01.033] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:56:01.043] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:56:01.142] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:56:01.148] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:56:01.234] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:56:01.242] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:56:01.350] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:56:01.362] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:56:01.470] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:56:01.481] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.

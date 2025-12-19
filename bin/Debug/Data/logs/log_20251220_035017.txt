@@ -1,0 +1,187 @@
+[03:50:17.872] [INFO] Child forms will be loaded on demand
+[03:50:17.879] [OK] Main Panel initialized
+[03:50:17.882] [INFO] Connected to: TCP 192.168.1.150:1502 (Slave 1)
+[03:50:18.860] [DEBUG] Switched to tab: 📡 SENSORS
+[03:50:18.927] [INFO] Sensor Monitor initialized
+[03:50:19.266] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[03:50:19.319] [INFO] Auto Pilot initialized
+[03:50:23.956] [DEBUG] Switched to tab: ⚙️ CONFIG
+[03:50:24.796] [DEBUG] Switched to tab: 📡 SENSORS
+[03:50:25.250] [DEBUG] Switched to tab: 🎮 MANUAL
+[03:50:25.330] [INFO] Motor scales applied: M1:1.00 M2:1.00 M3:1.25 M4:1.00
+[03:50:25.334] [INFO] Manual Control initialized
+[03:50:26.011] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[03:50:26.097] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[03:50:26.567] [DEBUG] Motor: M1=-200 M2=-200 M3=-250 M4=-200
+[03:50:26.648] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[03:50:26.951] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[03:50:27.030] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[03:50:27.468] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[03:50:27.532] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[03:50:27.839] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[03:50:28.147] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[03:50:28.182] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[03:50:28.494] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[03:50:28.567] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[03:50:28.668] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[03:50:28.748] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[03:50:28.815] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[03:50:28.900] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[03:50:29.636] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[03:50:30.497] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[03:50:30.987] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[03:50:31.252] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[03:50:31.916] [DEBUG] Motor: M1=-200 M2=-200 M3=-250 M4=-200
+[03:50:31.995] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[03:50:32.126] [DEBUG] Motor: M1=-200 M2=-200 M3=-250 M4=-200
+[03:50:32.209] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[03:50:32.307] [DEBUG] Motor: M1=-200 M2=-200 M3=-250 M4=-200
+[03:50:32.420] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[03:50:32.455] [DEBUG] Motor: M1=-200 M2=-200 M3=-250 M4=-200
+[03:50:32.839] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[03:50:44.469] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[03:50:49.301] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[03:50:49.857] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[03:50:50.159] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[03:50:50.733] [DEBUG] Switched to tab: 📡 SENSORS
+[03:51:04.649] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[03:51:09.252] [INFO] Mode changed to: OBSTACLE_AVOIDANCE
+[03:51:13.995] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[03:51:29.409] [OK] Auto Pilot started: OBSTACLE_AVOIDANCE
+[03:51:29.453] [INFO] [SENSOR] US: L=0 R=0 | LDR: L=0 R=64 Diff=-64
+[03:51:29.486] [DEBUG] Motor: M1=102 M2=102 M3=127 M4=102
+[03:51:29.488] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FULL SPEED (L:CLEAR R:CLEAR)
+[03:51:29.539] [DEBUG] Motor: M1=102 M2=102 M3=127 M4=102
+[03:51:29.549] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FULL SPEED (L:CLEAR R:CLEAR)
+[03:51:29.566] [INFO] [SENSOR] US: L=0 R=0 | LDR: L=0 R=81 Diff=-81
+[03:51:29.605] [DEBUG] Motor: M1=102 M2=102 M3=127 M4=102
+[03:51:29.615] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FULL SPEED (L:CLEAR R:CLEAR)
+[03:51:29.674] [DEBUG] Motor: M1=102 M2=102 M3=127 M4=102
+[03:51:29.683] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FULL SPEED (L:CLEAR R:CLEAR)
+[03:51:29.696] [INFO] [SENSOR] US: L=0 R=0 | LDR: L=0 R=59 Diff=-59
+[03:51:29.743] [DEBUG] Motor: M1=102 M2=102 M3=127 M4=102
+[03:51:29.758] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FULL SPEED (L:CLEAR R:CLEAR)
+[03:51:29.793] [INFO] [SENSOR] US: L=0 R=0 | LDR: L=0 R=79 Diff=-79
+[03:51:29.819] [DEBUG] Motor: M1=102 M2=102 M3=127 M4=102
+[03:51:29.822] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FULL SPEED (L:CLEAR R:CLEAR)
+[03:51:29.874] [DEBUG] Motor: M1=102 M2=102 M3=127 M4=102
+[03:51:29.877] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FULL SPEED (L:CLEAR R:CLEAR)
+[03:51:29.907] [INFO] [SENSOR] US: L=0 R=0 | LDR: L=0 R=82 Diff=-82
+[03:51:29.926] [DEBUG] Motor: M1=102 M2=102 M3=127 M4=102
+[03:51:29.937] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FULL SPEED (L:CLEAR R:CLEAR)
+[03:51:29.988] [DEBUG] Motor: M1=102 M2=102 M3=127 M4=102
+[03:51:29.988] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FULL SPEED (L:CLEAR R:CLEAR)
+[03:51:30.005] [INFO] [SENSOR] US: L=0 R=0 | LDR: L=0 R=64 Diff=-64
+[03:51:30.044] [DEBUG] Motor: M1=102 M2=102 M3=127 M4=102
+[03:51:30.055] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FULL SPEED (L:CLEAR R:CLEAR)
+[03:51:30.106] [DEBUG] Motor: M1=102 M2=102 M3=127 M4=102
+[03:51:30.122] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FULL SPEED (L:CLEAR R:CLEAR)
+[03:51:30.148] [INFO] [SENSOR] US: L=0 R=0 | LDR: L=0 R=75 Diff=-75
+[03:51:30.180] [DEBUG] Motor: M1=102 M2=102 M3=127 M4=102
+[03:51:30.197] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FULL SPEED (L:CLEAR R:CLEAR)
+[03:51:30.230] [INFO] [SENSOR] US: L=0 R=0 | LDR: L=0 R=78 Diff=-78
+[03:51:30.245] [DEBUG] Motor: M1=102 M2=102 M3=127 M4=102
+[03:51:30.245] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FULL SPEED (L:CLEAR R:CLEAR)
+[03:51:30.292] [DEBUG] Motor: M1=102 M2=102 M3=127 M4=102
+[03:51:30.311] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FULL SPEED (L:CLEAR R:CLEAR)
+[03:51:30.342] [INFO] [SENSOR] US: L=0 R=0 | LDR: L=0 R=69 Diff=-69
+[03:51:30.356] [DEBUG] Motor: M1=102 M2=102 M3=127 M4=102
+[03:51:30.372] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FULL SPEED (L:CLEAR R:CLEAR)
+[03:51:30.436] [DEBUG] Motor: M1=102 M2=102 M3=127 M4=102
+[03:51:30.470] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FULL SPEED (L:CLEAR R:CLEAR)
+[03:51:30.500] [DEBUG] Motor: M1=102 M2=102 M3=127 M4=102
+[03:51:30.503] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FULL SPEED (L:CLEAR R:CLEAR)
+[03:51:30.503] [INFO] [SENSOR] US: L=0 R=0 | LDR: L=0 R=80 Diff=-80
+[03:51:30.553] [INFO] [SENSOR] US: L=0 R=0 | LDR: L=0 R=80 Diff=-80
+[03:51:30.580] [DEBUG] Motor: M1=102 M2=102 M3=127 M4=102
+[03:51:30.580] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FULL SPEED (L:CLEAR R:CLEAR)
+[03:51:30.630] [DEBUG] Motor: M1=102 M2=102 M3=127 M4=102
+[03:51:30.647] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FULL SPEED (L:CLEAR R:CLEAR)
+[03:51:30.664] [INFO] [SENSOR] US: L=0 R=0 | LDR: L=0 R=90 Diff=-90
+[03:51:30.677] [DEBUG] Motor: M1=102 M2=102 M3=127 M4=102
+[03:51:30.694] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FULL SPEED (L:CLEAR R:CLEAR)
+[03:51:30.745] [DEBUG] Motor: M1=102 M2=102 M3=127 M4=102
+[03:51:30.757] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FULL SPEED (L:CLEAR R:CLEAR)
+[03:51:30.787] [INFO] [SENSOR] US: L=0 R=0 | LDR: L=0 R=89 Diff=-89
+[03:51:30.805] [DEBUG] Motor: M1=102 M2=102 M3=127 M4=102
+[03:51:30.822] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FULL SPEED (L:CLEAR R:CLEAR)
+[03:51:30.875] [DEBUG] Motor: M1=102 M2=102 M3=127 M4=102
+[03:51:30.889] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FULL SPEED (L:CLEAR R:CLEAR)
+[03:51:30.898] [INFO] [SENSOR] US: L=0 R=0 | LDR: L=0 R=79 Diff=-79
+[03:51:30.946] [DEBUG] Motor: M1=102 M2=102 M3=127 M4=102
+[03:51:30.957] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FULL SPEED (L:CLEAR R:CLEAR)
+[03:51:30.998] [INFO] [SENSOR] US: L=603 R=0 | LDR: L=0 R=64 Diff=-64
+[03:51:31.012] [DEBUG] Motor: M1=81 M2=81 M3=101 M4=81
+[03:51:31.021] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FORWARD - obstacle ahead (L:603 R:0) (favor right)
+[03:51:31.058] [DEBUG] Motor: M1=81 M2=81 M3=101 M4=81
+[03:51:31.078] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FORWARD - obstacle ahead (L:603 R:0) (favor right)
+[03:51:31.109] [INFO] [SENSOR] US: L=571 R=0 | LDR: L=0 R=93 Diff=-93
+[03:51:31.148] [DEBUG] Motor: M1=127 M2=77 M3=158 M4=77
+[03:51:31.154] [INFO] [OBSTACLE_AVOIDANCE] ↗️ ADJUST RIGHT (R:0 > L:571)
+[03:51:31.191] [DEBUG] Motor: M1=127 M2=77 M3=158 M4=77
+[03:51:31.220] [INFO] [OBSTACLE_AVOIDANCE] ↗️ ADJUST RIGHT (R:0 > L:571)
+[03:51:31.237] [INFO] [SENSOR] US: L=571 R=0 | LDR: L=0 R=107 Diff=-107
+[03:51:31.264] [DEBUG] Motor: M1=127 M2=77 M3=158 M4=77
+[03:51:31.269] [INFO] [OBSTACLE_AVOIDANCE] ↗️ ADJUST RIGHT (R:0 > L:571)
+[03:51:31.307] [DEBUG] Motor: M1=127 M2=77 M3=158 M4=77
+[03:51:31.313] [INFO] [OBSTACLE_AVOIDANCE] ↗️ ADJUST RIGHT (R:0 > L:571)
+[03:51:31.334] [INFO] [SENSOR] US: L=566 R=0 | LDR: L=0 R=77 Diff=-77
+[03:51:31.381] [DEBUG] Motor: M1=127 M2=77 M3=158 M4=77
+[03:51:31.396] [INFO] [OBSTACLE_AVOIDANCE] ↗️ ADJUST RIGHT (R:0 > L:566)
+[03:51:31.431] [INFO] [SENSOR] US: L=565 R=0 | LDR: L=0 R=107 Diff=-107
+[03:51:31.447] [DEBUG] Motor: M1=127 M2=77 M3=158 M4=77
+[03:51:31.458] [INFO] [OBSTACLE_AVOIDANCE] ↗️ ADJUST RIGHT (R:0 > L:565)
+[03:51:31.500] [DEBUG] Motor: M1=127 M2=77 M3=158 M4=77
+[03:51:31.506] [INFO] [OBSTACLE_AVOIDANCE] ↗️ ADJUST RIGHT (R:0 > L:565)
+[03:51:31.538] [INFO] [SENSOR] US: L=565 R=0 | LDR: L=0 R=70 Diff=-70
+[03:51:31.553] [DEBUG] Motor: M1=127 M2=77 M3=158 M4=77
+[03:51:31.569] [INFO] [OBSTACLE_AVOIDANCE] ↗️ ADJUST RIGHT (R:0 > L:565)
+[03:51:31.631] [DEBUG] Motor: M1=127 M2=77 M3=158 M4=77
+[03:51:31.639] [INFO] [OBSTACLE_AVOIDANCE] ↗️ ADJUST RIGHT (R:0 > L:565)
+[03:51:31.656] [INFO] [SENSOR] US: L=568 R=0 | LDR: L=0 R=80 Diff=-80
+[03:51:31.697] [DEBUG] Motor: M1=127 M2=77 M3=158 M4=77
+[03:51:31.697] [INFO] [OBSTACLE_AVOIDANCE] ↗️ ADJUST RIGHT (R:0 > L:568)
+[03:51:31.762] [DEBUG] Motor: M1=127 M2=77 M3=158 M4=77
+[03:51:31.795] [INFO] [OBSTACLE_AVOIDANCE] ↗️ ADJUST RIGHT (R:0 > L:568)
+[03:51:31.812] [INFO] [SENSOR] US: L=0 R=0 | LDR: L=0 R=80 Diff=-80
+[03:51:31.826] [DEBUG] Motor: M1=102 M2=102 M3=127 M4=102
+[03:51:31.831] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FULL SPEED (L:CLEAR R:CLEAR)
+[03:51:31.876] [INFO] [SENSOR] US: L=0 R=0 | LDR: L=0 R=80 Diff=-80
+[03:51:31.891] [DEBUG] Motor: M1=102 M2=102 M3=127 M4=102
+[03:51:31.906] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FULL SPEED (L:CLEAR R:CLEAR)
+[03:51:31.953] [DEBUG] Motor: M1=102 M2=102 M3=127 M4=102
+[03:51:31.958] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FULL SPEED (L:CLEAR R:CLEAR)
+[03:51:31.977] [INFO] [SENSOR] US: L=0 R=0 | LDR: L=0 R=103 Diff=-103
+[03:51:32.001] [DEBUG] Motor: M1=102 M2=102 M3=127 M4=102
+[03:51:32.012] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FULL SPEED (L:CLEAR R:CLEAR)
+[03:51:32.065] [DEBUG] Motor: M1=102 M2=102 M3=127 M4=102
+[03:51:32.073] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FULL SPEED (L:CLEAR R:CLEAR)
+[03:51:32.086] [INFO] [SENSOR] US: L=0 R=0 | LDR: L=0 R=112 Diff=-112
+[03:51:32.128] [DEBUG] Motor: M1=102 M2=102 M3=127 M4=102
+[03:51:32.134] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FULL SPEED (L:CLEAR R:CLEAR)
+[03:51:32.178] [DEBUG] Motor: M1=102 M2=102 M3=127 M4=102
+[03:51:32.197] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FULL SPEED (L:CLEAR R:CLEAR)
+[03:51:32.215] [INFO] [SENSOR] US: L=0 R=0 | LDR: L=0 R=83 Diff=-83
+[03:51:32.242] [DEBUG] Motor: M1=102 M2=102 M3=127 M4=102
+[03:51:32.258] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FULL SPEED (L:CLEAR R:CLEAR)
+[03:51:32.310] [INFO] [SENSOR] US: L=0 R=141 | LDR: L=0 R=86 Diff=-86
+[03:51:32.322] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[03:51:32.328] [INFO] [OBSTACLE_AVOIDANCE] ⬅️ SHARP LEFT - avoid right (L:0 >> R:141)
+[03:51:32.377] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[03:51:32.401] [INFO] [OBSTACLE_AVOIDANCE] ⬅️ SHARP LEFT - avoid right (L:0 >> R:141)
+[03:51:32.417] [INFO] [SENSOR] US: L=0 R=141 | LDR: L=0 R=99 Diff=-99
+[03:51:32.447] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[03:51:32.466] [INFO] [OBSTACLE_AVOIDANCE] ⬅️ SHARP LEFT - avoid right (L:0 >> R:141)
+[03:51:32.511] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[03:51:32.517] [INFO] [OBSTACLE_AVOIDANCE] ⬅️ SHARP LEFT - avoid right (L:0 >> R:141)
+[03:51:32.530] [INFO] [SENSOR] US: L=684 R=0 | LDR: L=66 R=102 Diff=-36
+[03:51:36.600] [ERROR] Motor Error: SetEnable error: Unable to read data from the transport connection: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+[03:51:38.566] [ERROR] Read error: Unable to read data from the transport connection: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+[03:51:40.573] [ERROR] Motor Error: SetEnable error: Unable to read data from the transport connection: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+[03:51:42.632] [ERROR] Motor Error: SetMotor error: Unable to read data from the transport connection: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+[03:51:42.636] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FORWARD - obstacle ahead (L:684 R:0) (favor right)
+[03:51:44.664] [ERROR] Motor Error: SetEnable error: Unable to read data from the transport connection: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+[03:51:46.703] [ERROR] Motor Error: SetEnable error: Unable to read data from the transport connection: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+[03:51:48.734] [ERROR] Motor Error: SetMotor error: Unable to read data from the transport connection: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+[03:51:48.740] [INFO] [OBSTACLE_AVOIDANCE] ⬆️ FORWARD - obstacle ahead (L:684 R:0) (favor right)
+[03:51:48.972] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout

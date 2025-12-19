@@ -1,0 +1,12 @@
+[04:06:56.149] [INFO] Child forms will be loaded on demand
+[04:06:56.171] [OK] Main Panel initialized
+[04:06:56.179] [INFO] Connected to: TCP 192.168.1.150:1502 (Slave 1)
+[04:06:58.387] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[04:06:58.711] [INFO] Auto Pilot initialized
+[04:07:06.574] [INFO] Mode changed to: WALL_FOLLOWER
+[04:07:08.230] [OK] Auto Pilot started: WALL_FOLLOWER
+[04:07:08.295] [INFO] [SENSOR] US: L=378 R=0 | LDR: L=960 R=1513 Diff=-553
+[04:07:08.328] [DEBUG] Motor: M1=114 M2=186 M3=136 M4=186
+[04:07:08.361] [INFO] [WALL_FOLLOWER_LEFT] ↗️ MOVE RIGHT (too close: 378mm)
+[04:07:08.717] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[04:07:10.534] [ERROR] Motor Error: SetEnable error: Unable to read data from the transport connection: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.

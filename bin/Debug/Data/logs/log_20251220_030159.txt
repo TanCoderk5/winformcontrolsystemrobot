@@ -1,0 +1,153 @@
+[03:01:59.604] [INFO] Child forms will be loaded on demand
+[03:01:59.618] [OK] Main Panel initialized
+[03:01:59.623] [INFO] Connected to: TCP 192.168.1.150:1502 (Slave 1)
+[03:02:01.008] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[03:02:01.082] [INFO] Auto Pilot initialized
+[03:02:01.198] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:01.320] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:01.432] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:01.534] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:01.650] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:01.750] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:01.870] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:01.967] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:02.083] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:02.185] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:02.308] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:02.419] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:02.515] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:02.634] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:02.731] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:02.840] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:02.948] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:03.059] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:03.103] [DEBUG] Switched to tab: 📡 SENSORS
+[03:02:03.227] [INFO] Sensor Monitor initialized
+[03:02:03.408] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:03.483] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:03.536] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:03.571] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:03.611] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:03.629] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:03.681] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:03.695] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:03.723] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:03.781] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:03.823] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:03.908] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:03.945] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:04.006] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:04.074] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:04.121] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:04.170] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:04.215] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:04.265] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:04.340] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:04.388] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:04.430] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:04.488] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:04.548] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:04.621] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:04.661] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:04.715] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:04.779] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:04.804] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:04.828] [DEBUG] Switched to tab: 🎮 MANUAL
+[03:02:04.942] [INFO] Motor scales applied: M1:1.00 M2:1.00 M3:1.25 M4:1.00
+[03:02:04.960] [INFO] Manual Control initialized
+[03:02:05.107] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:05.135] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:05.227] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:05.285] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:05.295] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:05.338] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:05.364] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:05.411] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:05.449] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:05.469] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:05.558] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:05.576] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:05.638] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:05.681] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:05.751] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:05.810] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:05.853] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:05.936] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:05.994] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:06.015] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:06.076] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:06.122] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:06.182] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:06.279] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:06.366] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:06.373] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:06.492] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:06.538] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:06.592] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:06.632] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:06.733] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:06.790] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:06.815] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:06.864] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:06.910] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:06.935] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:06.965] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:07.015] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:07.069] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:07.104] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:07.178] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:07.215] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:07.276] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:07.340] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:07.415] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:07.436] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:07.506] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:07.591] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:07.620] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:07.657] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[03:02:07.672] [INFO] Main Panel closing...
+[03:02:07.785] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:07.829] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:07.863] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:07.978] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:08.079] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:08.135] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:08.157] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:08.185] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:08.195] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:08.248] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:08.297] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:08.350] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:08.375] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:08.455] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:08.482] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:08.564] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:08.592] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:08.675] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:08.749] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[03:02:08.789] [ERROR] ReadTimer error: The operation is not allowed on non-connected sockets.
+[03:02:08.849] [ERROR] Read error: Not connected
+[03:02:08.866] [ERROR] ReadTimer error: Not connected
+[03:02:08.943] [ERROR] Read error: Not connected
+[03:02:08.991] [ERROR] ReadTimer error: Not connected
+[03:02:09.031] [ERROR] Read error: Not connected
+[03:02:09.095] [ERROR] ReadTimer error: Not connected
+[03:02:09.135] [ERROR] Read error: Not connected
+[03:02:09.198] [ERROR] ReadTimer error: Not connected
+[03:02:09.250] [ERROR] Read error: Not connected
+[03:02:09.301] [ERROR] ReadTimer error: Not connected
+[03:02:09.353] [ERROR] Read error: Not connected
+[03:02:09.420] [ERROR] ReadTimer error: Not connected
+[03:02:09.465] [ERROR] Read error: Not connected
+[03:02:09.528] [ERROR] ReadTimer error: Not connected
+[03:02:09.569] [ERROR] Read error: Not connected
+[03:02:09.640] [ERROR] ReadTimer error: Not connected
+[03:02:09.680] [ERROR] Read error: Not connected
+[03:02:09.754] [ERROR] ReadTimer error: Not connected
+[03:02:09.796] [ERROR] Read error: Not connected
+[03:02:09.865] [ERROR] ReadTimer error: Not connected
+[03:02:09.900] [ERROR] Read error: Not connected
+[03:02:09.973] [ERROR] ReadTimer error: Not connected
+[03:02:10.015] [ERROR] Read error: Not connected
+[03:02:10.075] [ERROR] ReadTimer error: Not connected
+[03:02:10.119] [ERROR] Read error: Not connected

@@ -1,0 +1,8 @@
+[05:17:39.003] [INFO] Child forms will be loaded on demand
+[05:17:39.011] [OK] Main Panel initialized
+[05:17:39.019] [INFO] Connected to: TCP 192.168.1.150:1502 (Slave 1)
+[05:17:40.737] [DEBUG] Switched to tab: 🎮 MANUAL
+[05:17:40.925] [INFO] Manual Control initialized
+[05:17:41.297] [DEBUG] Switched to tab: 📡 SENSORS
+[05:17:41.456] [INFO] Sensor Monitor initialized
+[05:17:41.909] [DEBUG] Switched to tab: 🤖 AUTO PILOT

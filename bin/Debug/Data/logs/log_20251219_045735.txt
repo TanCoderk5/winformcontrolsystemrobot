@@ -1,0 +1,421 @@
+[04:57:35.560] [INFO] Child forms will be loaded on demand
+[04:57:35.571] [OK] Main Panel initialized
+[04:57:35.577] [INFO] Connected to: TCP 192.168.1.150:1502 (Slave 1)
+[04:57:36.807] [DEBUG] Switched to tab: 🎮 MANUAL
+[04:57:36.998] [INFO] Manual Control initialized
+[04:57:37.939] [DEBUG] Switched to tab: 📡 SENSORS
+[04:57:38.126] [INFO] Sensor Monitor initialized
+[04:57:38.729] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[04:57:38.865] [INFO] Auto Pilot initialized
+[04:57:42.330] [INFO] Mode changed to: OBSTACLE_AVOIDANCE
+[04:57:44.771] [OK] Auto Pilot started: OBSTACLE_AVOIDANCE
+[04:57:44.857] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:44.861] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:44.963] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:44.999] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:45.046] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:45.064] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:45.123] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:45.138] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:45.172] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:45.184] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:45.235] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:45.251] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:45.289] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:45.311] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:45.381] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:45.389] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:45.417] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:45.426] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:45.477] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:45.486] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:45.545] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:45.557] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:45.612] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:45.626] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:45.681] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:45.686] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:45.718] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:45.725] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:45.787] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:45.795] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:45.853] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:45.860] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:45.919] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:45.931] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:45.992] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:45.999] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:46.041] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:46.051] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:46.104] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:46.112] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:46.165] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:46.177] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:46.233] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:46.245] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:46.290] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:46.299] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:46.365] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:46.380] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:46.433] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:46.444] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:46.504] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:46.529] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:46.557] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:46.568] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:46.634] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:46.638] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:46.664] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:46.671] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:46.732] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:46.740] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:46.790] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:46.803] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:46.870] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:46.880] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:46.948] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:46.957] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:46.988] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:47.002] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:47.039] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:47.054] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:47.112] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:47.125] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:47.155] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:47.164] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:47.221] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:47.244] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:47.283] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:47.293] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:47.343] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:47.352] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:47.411] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:47.420] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:47.466] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:47.480] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:47.546] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:47.555] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:47.591] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:47.600] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:47.659] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:47.674] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:47.726] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:47.737] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:47.793] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:47.802] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:47.840] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:47.868] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:47.910] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:47.924] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:47.978] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:47.987] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:48.029] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:48.040] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:48.092] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:48.108] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:48.164] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:48.178] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:48.235] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:48.244] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:48.289] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:48.298] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:48.350] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:48.364] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:48.428] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:48.438] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:48.472] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:48.481] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:48.546] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:48.562] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:48.598] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:48.623] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:48.660] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:48.671] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:48.715] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:48.724] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:48.801] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:48.814] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:48.861] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:48.870] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:48.909] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:48.920] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:48.985] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:48.999] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:49.045] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:49.056] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:49.101] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:49.111] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:49.152] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:49.167] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:49.229] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:49.257] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:49.305] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:49.317] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:49.360] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:49.374] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:49.416] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:49.444] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:49.493] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:49.505] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:49.564] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:49.575] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:49.600] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:49.632] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:49.678] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:49.687] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:49.745] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:49.754] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:49.805] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:49.843] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:49.905] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:49.918] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:49.967] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:49.980] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:50.041] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:50.071] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:50.165] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:50.178] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:50.202] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:57:50.216] [WARN] Auto Pilot paused
+[04:57:52.003] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:57:52.043] [INFO] Auto Pilot stopped
+[04:57:54.546] [OK] Auto Pilot started: OBSTACLE_AVOIDANCE
+[04:57:54.604] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:54.626] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:54.695] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:54.713] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:54.741] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:54.758] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:54.807] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:54.825] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:54.893] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:54.913] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:54.941] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:54.963] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:55.017] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:55.032] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:55.060] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:55.069] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:55.108] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:55.113] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:55.166] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:55.173] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:55.230] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:55.242] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:55.297] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:55.315] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:55.369] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:55.379] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:55.442] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:55.453] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:55.495] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:55.512] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:55.569] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:55.611] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:55.639] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:55.651] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:55.693] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:55.711] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:55.765] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:55.777] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:55.814] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:55.827] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:55.888] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:55.915] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:55.978] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:55.992] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:56.041] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:56.053] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:338mm, prefer left)
+[04:57:56.119] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:56.130] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:56.185] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:56.192] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:56.231] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:56.238] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:56.297] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:56.306] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:56.359] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:56.371] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:56.418] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:56.426] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:56.491] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:56.504] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:56.546] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:56.559] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:56.645] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:57:56.657] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:351mm, prefer left)
+[04:57:56.678] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:57:56.699] [WARN] Auto Pilot paused
+[04:57:57.744] [DEBUG] Switched to tab: 📊 DASHBOARD
+[04:57:58.392] [DEBUG] Switched to tab: 🎮 MANUAL
+[04:57:59.527] [DEBUG] Motor: M1=200 M2=200 M3=200 M4=200
+[04:57:59.611] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:58:00.631] [DEBUG] Motor: M1=-200 M2=-200 M3=-200 M4=-200
+[04:58:00.705] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:58:00.995] [DEBUG] Motor: M1=-200 M2=-200 M3=-200 M4=-200
+[04:58:01.082] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:58:01.494] [DEBUG] Motor: M1=180 M2=-180 M3=180 M4=-180
+[04:58:01.549] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:58:01.829] [DEBUG] Motor: M1=180 M2=-180 M3=180 M4=-180
+[04:58:01.909] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:58:02.001] [DEBUG] Motor: M1=180 M2=-180 M3=180 M4=-180
+[04:58:02.096] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:58:02.755] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[04:58:03.375] [DEBUG] Switched to tab: 📡 SENSORS
+[04:58:14.180] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[04:58:18.538] [DEBUG] Switched to tab: ⚙️ CONFIG
+[04:58:28.847] [DEBUG] Switched to tab: 📊 DASHBOARD
+[04:58:39.435] [INFO] Returning to home position
+[04:58:43.401] [WARN] System paused from Dashboard
+[04:58:44.787] [INFO] System stopped from Dashboard
+[04:58:48.095] [OK] System started from Dashboard
+[04:58:52.579] [DEBUG] Switched to tab: 🎮 MANUAL
+[04:58:53.932] [DEBUG] Motor: M1=200 M2=200 M3=200 M4=200
+[04:58:53.957] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:58:54.594] [DEBUG] Motor: M1=-200 M2=-200 M3=-200 M4=-200
+[04:58:54.713] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:58:55.315] [DEBUG] Motor: M1=180 M2=-180 M3=180 M4=-180
+[04:58:55.408] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:58:55.762] [DEBUG] Motor: M1=180 M2=-180 M3=180 M4=-180
+[04:58:55.839] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:58:55.978] [DEBUG] Motor: M1=180 M2=-180 M3=180 M4=-180
+[04:58:56.066] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:58:56.182] [DEBUG] Motor: M1=180 M2=-180 M3=180 M4=-180
+[04:58:56.257] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:58:56.368] [DEBUG] Motor: M1=180 M2=-180 M3=180 M4=-180
+[04:58:56.431] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:58:56.523] [DEBUG] Motor: M1=180 M2=-180 M3=180 M4=-180
+[04:58:56.589] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:58:56.733] [DEBUG] Motor: M1=180 M2=-180 M3=180 M4=-180
+[04:58:56.782] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:58:58.918] [DEBUG] Switched to tab: 📡 SENSORS
+[04:58:59.714] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[04:59:07.026] [INFO] Auto Pilot resumed
+[04:59:07.090] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:07.108] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:447mm, prefer left)
+[04:59:07.168] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:07.202] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:447mm, prefer left)
+[04:59:07.249] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:07.269] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:447mm, prefer left)
+[04:59:07.340] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:07.375] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:442mm, prefer left)
+[04:59:07.421] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:07.443] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:442mm, prefer left)
+[04:59:07.523] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:07.544] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:442mm, prefer left)
+[04:59:07.618] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:07.638] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:442mm, prefer left)
+[04:59:07.707] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:07.721] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:442mm, prefer left)
+[04:59:07.785] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:07.822] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:447mm, prefer left)
+[04:59:07.850] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:07.864] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:447mm, prefer left)
+[04:59:07.946] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:07.957] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:447mm, prefer left)
+[04:59:07.991] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:08.005] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:447mm, prefer left)
+[04:59:08.018] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:08.024] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:447mm, prefer left)
+[04:59:08.075] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:08.081] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:447mm, prefer left)
+[04:59:08.130] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:08.143] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:447mm, prefer left)
+[04:59:08.220] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:08.237] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:442mm, prefer left)
+[04:59:08.293] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:08.328] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:442mm, prefer left)
+[04:59:08.385] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:08.399] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:443mm, prefer left)
+[04:59:08.483] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:08.496] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:443mm, prefer left)
+[04:59:08.551] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:08.567] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:443mm, prefer left)
+[04:59:08.602] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:08.617] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:443mm, prefer left)
+[04:59:08.685] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:08.702] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:443mm, prefer left)
+[04:59:08.757] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:08.788] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:443mm, prefer left)
+[04:59:08.830] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:08.846] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:447mm, prefer left)
+[04:59:08.914] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:59:08.927] [WARN] Auto Pilot paused
+[04:59:09.753] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:59:09.838] [INFO] Auto Pilot stopped
+[04:59:10.494] [OK] Auto Pilot started: OBSTACLE_AVOIDANCE
+[04:59:10.559] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:10.568] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:442mm, prefer left)
+[04:59:10.625] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:10.637] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:442mm, prefer left)
+[04:59:10.707] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:10.731] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:442mm, prefer left)
+[04:59:10.778] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:10.801] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:447mm, prefer left)
+[04:59:10.850] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:10.875] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:447mm, prefer left)
+[04:59:10.918] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:10.931] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:442mm, prefer left)
+[04:59:10.969] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:10.985] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:442mm, prefer left)
+[04:59:11.014] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:11.039] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:443mm, prefer left)
+[04:59:11.089] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:11.097] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:443mm, prefer left)
+[04:59:11.154] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:11.163] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:443mm, prefer left)
+[04:59:11.187] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:11.209] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:443mm, prefer left)
+[04:59:11.248] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:11.261] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:443mm, prefer left)
+[04:59:11.311] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:11.320] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:443mm, prefer left)
+[04:59:11.378] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:11.396] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:442mm, prefer left)
+[04:59:11.431] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:11.440] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:442mm, prefer left)
+[04:59:11.495] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:11.507] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:442mm, prefer left)
+[04:59:11.576] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:11.588] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:442mm, prefer left)
+[04:59:11.620] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:11.647] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:442mm, prefer left)
+[04:59:11.707] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:11.718] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:442mm, prefer left)
+[04:59:11.774] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:11.789] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:443mm, prefer left)
+[04:59:11.839] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:11.865] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:443mm, prefer left)
+[04:59:11.905] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:11.939] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:443mm, prefer left)
+[04:59:11.976] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:11.985] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:443mm, prefer left)
+[04:59:12.036] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:12.057] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:443mm, prefer left)
+[04:59:12.121] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:12.158] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:443mm, prefer left)
+[04:59:12.194] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:12.212] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:443mm, prefer left)
+[04:59:12.294] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:12.313] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:447mm, prefer left)
+[04:59:12.354] [DEBUG] Motor: M1=75 M2=150 M3=75 M4=150
+[04:59:12.362] [INFO] [OBSTACLE_AVOIDANCE] ↖️ ARC LEFT (Warning: F:447mm, prefer left)
+[04:59:12.389] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:59:12.422] [WARN] Auto Pilot paused
+[04:59:22.415] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:59:22.514] [INFO] Main Panel closing...
+[04:59:22.899] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:59:23.087] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:59:23.205] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:59:23.314] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:59:23.404] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:59:23.485] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:59:23.552] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:59:23.552] [ERROR] Read error: Cannot access a disposed object.
+Object name: 'FrmSensorMonitor'.
+[04:59:23.577] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:59:23.649] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:59:23.793] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:59:23.905] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:59:24.130] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:59:24.169] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.

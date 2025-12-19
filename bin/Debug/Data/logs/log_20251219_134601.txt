@@ -1,0 +1,20 @@
+[13:46:01.949] [INFO] Child forms will be loaded on demand
+[13:46:01.956] [OK] Main Panel initialized
+[13:46:01.958] [INFO] Connected to: TCP 10.225.111.150:1502 (Slave 1)
+[13:46:03.204] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[13:46:03.391] [INFO] Auto Pilot initialized
+[13:50:17.365] [ERROR] ReadTimer error: Unable to read data from the transport connection: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+[13:50:18.117] [ERROR] ReadTimer error: Response was not of expected transaction ID. Expected 2286, received 2285.
+[13:50:19.121] [ERROR] ReadTimer error: Response was not of expected transaction ID. Expected 2288, received 2287.
+[13:50:20.128] [ERROR] ReadTimer error: Response was not of expected transaction ID. Expected 2290, received 2289.
+[13:50:21.128] [ERROR] ReadTimer error: Response was not of expected transaction ID. Expected 2292, received 2291.
+[13:50:22.119] [ERROR] ReadTimer error: Response was not of expected transaction ID. Expected 2294, received 2293.
+[13:50:23.115] [ERROR] ReadTimer error: Response was not of expected transaction ID. Expected 2296, received 2295.
+[13:50:24.117] [ERROR] ReadTimer error: Response was not of expected transaction ID. Expected 2298, received 2297.
+[13:50:25.144] [ERROR] ReadTimer error: Response was not of expected transaction ID. Expected 2300, received 2299.
+[13:50:26.125] [ERROR] ReadTimer error: Response was not of expected transaction ID. Expected 2302, received 2301.
+[13:50:27.126] [ERROR] ReadTimer error: Response was not of expected transaction ID. Expected 2304, received 2303.
+[13:50:28.124] [ERROR] ReadTimer error: Response was not of expected transaction ID. Expected 2306, received 2305.
+[13:50:29.133] [ERROR] ReadTimer error: Response was not of expected transaction ID. Expected 2308, received 2307.
+[13:50:30.233] [ERROR] Motor Error: SetMotor error: Response was not of expected transaction ID. Expected 2311, received 2310.
+[13:50:30.239] [INFO] Main Panel closing...

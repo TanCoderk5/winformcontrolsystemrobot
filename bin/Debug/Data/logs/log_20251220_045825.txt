@@ -1,0 +1,34 @@
+[04:58:25.313] [INFO] Child forms will be loaded on demand
+[04:58:25.316] [OK] Main Panel initialized
+[04:58:25.318] [INFO] Connected to: TCP 192.168.1.150:1502 (Slave 1)
+[04:58:26.821] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[04:58:26.881] [INFO] Auto Pilot initialized
+[04:58:27.915] [DEBUG] Switched to tab: 🎮 MANUAL
+[04:58:27.993] [INFO] Motor scales applied: M1:1.00 M2:1.00 M3:1.25 M4:1.00
+[04:58:27.994] [INFO] Manual Control initialized
+[04:58:36.329] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:58:36.344] [INFO] Main Panel closing...
+[04:58:36.399] [ERROR] ReadTimer error (attempt 1/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:58:36.470] [ERROR] ReadTimer error (attempt 2/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:58:36.475] [ERROR] ReadTimer error (attempt 1/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:58:36.514] [ERROR] ReadTimer error (attempt 2/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:58:36.542] [ERROR] ReadTimer error (attempt 1/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:58:36.574] [ERROR] ReadTimer error (attempt 2/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:58:36.660] [ERROR] ReadTimer error (attempt 1/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:58:36.698] [ERROR] ReadTimer error (attempt 2/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:58:36.763] [ERROR] ReadTimer error (attempt 1/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:58:36.827] [ERROR] ReadTimer error (attempt 2/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:58:36.877] [ERROR] ReadTimer error (attempt 1/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:58:36.928] [ERROR] ReadTimer error (attempt 2/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:58:36.988] [ERROR] ReadTimer error (attempt 1/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:58:37.035] [ERROR] ReadTimer error (attempt 2/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:58:37.099] [ERROR] ReadTimer error (attempt 1/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:58:37.148] [ERROR] ReadTimer error (attempt 2/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:58:37.211] [ERROR] ReadTimer error (attempt 1/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:58:37.249] [ERROR] ReadTimer error (attempt 2/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:58:37.322] [ERROR] ReadTimer error (attempt 1/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:58:37.372] [ERROR] ReadTimer error (attempt 2/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:58:37.432] [ERROR] ReadTimer error (attempt 1/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:58:37.497] [ERROR] ReadTimer error (attempt 2/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:58:37.548] [ERROR] ReadTimer error (attempt 1/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:58:37.595] [ERROR] ReadTimer error (attempt 2/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.

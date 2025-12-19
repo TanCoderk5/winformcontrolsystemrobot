@@ -1,0 +1,107 @@
+[07:16:36.623] [INFO] Child forms will be loaded on demand
+[07:16:36.636] [OK] Main Panel initialized
+[07:16:36.638] [INFO] Connected to: TCP 192.168.1.150:1502 (Slave 1)
+[07:16:37.880] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[07:16:37.946] [INFO] Auto Pilot initialized
+[07:17:21.448] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:17:21.461] [INFO] Main Panel closing...
+[07:17:21.545] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:17:21.565] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:17:21.667] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:17:21.775] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:17:21.882] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:17:21.991] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:17:22.127] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:17:22.218] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:17:22.329] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:17:22.430] [ERROR] ReadTimer error: Not connected
+[07:17:22.544] [ERROR] ReadTimer error: Not connected
+[07:17:22.643] [ERROR] ReadTimer error: Not connected
+[07:17:22.767] [ERROR] ReadTimer error: Not connected
+[07:17:22.858] [ERROR] ReadTimer error: Not connected
+[07:17:22.985] [ERROR] ReadTimer error: Not connected
+[07:17:23.089] [ERROR] ReadTimer error: Not connected
+[07:17:23.205] [ERROR] ReadTimer error: Not connected
+[07:17:23.309] [ERROR] ReadTimer error: Not connected
+[07:17:23.418] [ERROR] ReadTimer error: Not connected
+[07:17:23.528] [ERROR] ReadTimer error: Not connected
+[07:17:23.651] [ERROR] ReadTimer error: Not connected
+[07:17:23.742] [ERROR] ReadTimer error: Not connected
+[07:17:23.850] [ERROR] ReadTimer error: Not connected
+[07:17:23.966] [ERROR] ReadTimer error: Not connected
+[07:17:24.085] [ERROR] ReadTimer error: Not connected
+[07:17:24.175] [ERROR] ReadTimer error: Not connected
+[07:17:24.283] [ERROR] ReadTimer error: Not connected
+[07:17:24.390] [ERROR] ReadTimer error: Not connected
+[07:17:24.501] [ERROR] ReadTimer error: Not connected
+[07:17:24.613] [ERROR] ReadTimer error: Not connected
+[07:17:24.724] [ERROR] ReadTimer error: Not connected
+[07:17:24.837] [ERROR] ReadTimer error: Not connected
+[07:17:24.954] [ERROR] ReadTimer error: Not connected
+[07:17:25.057] [ERROR] ReadTimer error: Not connected
+[07:17:25.172] [ERROR] ReadTimer error: Not connected
+[07:17:25.290] [ERROR] ReadTimer error: Not connected
+[07:17:25.397] [ERROR] ReadTimer error: Not connected
+[07:17:25.496] [ERROR] ReadTimer error: Not connected
+[07:17:25.625] [ERROR] ReadTimer error: Not connected
+[07:17:25.716] [ERROR] ReadTimer error: Not connected
+[07:17:25.838] [ERROR] ReadTimer error: Not connected
+[07:17:25.944] [ERROR] ReadTimer error: Not connected
+[07:17:26.046] [ERROR] ReadTimer error: Not connected
+[07:17:26.155] [ERROR] ReadTimer error: Not connected
+[07:17:26.270] [ERROR] ReadTimer error: Not connected
+[07:17:26.364] [ERROR] ReadTimer error: Not connected
+[07:17:26.534] [ERROR] ReadTimer error: Not connected
+[07:17:26.578] [ERROR] ReadTimer error: Not connected
+[07:17:26.705] [ERROR] ReadTimer error: Not connected
+[07:17:26.805] [ERROR] ReadTimer error: Not connected
+[07:17:26.918] [ERROR] ReadTimer error: Not connected
+[07:17:27.019] [ERROR] ReadTimer error: Not connected
+[07:17:27.137] [ERROR] ReadTimer error: Not connected
+[07:17:27.237] [ERROR] ReadTimer error: Not connected
+[07:17:27.346] [ERROR] ReadTimer error: Not connected
+[07:17:27.468] [ERROR] ReadTimer error: Not connected
+[07:17:27.571] [ERROR] ReadTimer error: Not connected
+[07:17:27.680] [ERROR] ReadTimer error: Not connected
+[07:17:27.787] [ERROR] ReadTimer error: Not connected
+[07:17:27.898] [ERROR] ReadTimer error: Not connected
+[07:17:28.004] [ERROR] ReadTimer error: Not connected
+[07:17:28.113] [ERROR] ReadTimer error: Not connected
+[07:17:28.221] [ERROR] ReadTimer error: Not connected
+[07:17:28.326] [ERROR] ReadTimer error: Not connected
+[07:17:28.437] [ERROR] ReadTimer error: Not connected
+[07:17:28.549] [ERROR] ReadTimer error: Not connected
+[07:17:28.666] [ERROR] ReadTimer error: Not connected
+[07:17:28.773] [ERROR] ReadTimer error: Not connected
+[07:17:28.883] [ERROR] ReadTimer error: Not connected
+[07:17:28.989] [ERROR] ReadTimer error: Not connected
+[07:17:29.095] [ERROR] ReadTimer error: Not connected
+[07:17:29.207] [ERROR] ReadTimer error: Not connected
+[07:17:29.314] [ERROR] ReadTimer error: Not connected
+[07:17:29.429] [ERROR] ReadTimer error: Not connected
+[07:17:29.530] [ERROR] ReadTimer error: Not connected
+[07:17:29.646] [ERROR] ReadTimer error: Not connected
+[07:17:29.748] [ERROR] ReadTimer error: Not connected
+[07:17:29.872] [ERROR] ReadTimer error: Not connected
+[07:17:29.967] [ERROR] ReadTimer error: Not connected
+[07:17:30.095] [ERROR] ReadTimer error: Not connected
+[07:17:30.196] [ERROR] ReadTimer error: Not connected
+[07:17:30.302] [ERROR] ReadTimer error: Not connected
+[07:17:30.411] [ERROR] ReadTimer error: Not connected
+[07:17:30.536] [ERROR] ReadTimer error: Not connected
+[07:17:30.639] [ERROR] ReadTimer error: Not connected
+[07:17:30.741] [ERROR] ReadTimer error: Not connected
+[07:17:30.848] [ERROR] ReadTimer error: Not connected
+[07:17:30.959] [ERROR] ReadTimer error: Not connected
+[07:17:31.082] [ERROR] ReadTimer error: Not connected
+[07:17:31.185] [ERROR] ReadTimer error: Not connected
+[07:17:31.304] [ERROR] ReadTimer error: Not connected
+[07:17:31.433] [ERROR] ReadTimer error: Not connected
+[07:17:31.534] [ERROR] ReadTimer error: Not connected
+[07:17:31.657] [ERROR] ReadTimer error: Not connected
+[07:17:31.762] [ERROR] ReadTimer error: Not connected
+[07:17:31.863] [ERROR] ReadTimer error: Not connected
+[07:17:31.976] [ERROR] ReadTimer error: Not connected
+[07:17:32.092] [ERROR] ReadTimer error: Not connected
+[07:17:32.193] [ERROR] ReadTimer error: Not connected
+[07:17:32.299] [ERROR] ReadTimer error: Not connected

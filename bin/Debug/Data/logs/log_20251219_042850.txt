@@ -1,0 +1,1122 @@
+[04:28:50.132] [INFO] Child forms will be loaded on demand
+[04:28:50.137] [OK] Main Panel initialized
+[04:28:50.141] [INFO] Connected to: TCP 192.168.1.150:1502 (Slave 1)
+[04:28:50.824] [DEBUG] Switched to tab: 🎮 MANUAL CONTROL
+[04:28:51.066] [INFO] Manual Control initialized
+[04:28:52.008] [DEBUG] Motor: M1=200 M2=200 M3=200 M4=200
+[04:28:52.043] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:28:52.767] [DEBUG] Motor: M1=200 M2=200 M3=200 M4=200
+[04:28:52.963] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:28:53.302] [DEBUG] Motor: M1=200 M2=200 M3=200 M4=200
+[04:28:53.657] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:28:53.831] [DEBUG] Motor: M1=200 M2=200 M3=200 M4=200
+[04:28:54.143] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:28:54.325] [DEBUG] Motor: M1=200 M2=200 M3=200 M4=200
+[04:28:54.461] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:28:55.417] [DEBUG] Motor: M1=-180 M2=180 M3=-180 M4=180
+[04:28:55.561] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:28:55.868] [DEBUG] Motor: M1=-180 M2=180 M3=-180 M4=180
+[04:28:56.120] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:28:57.302] [DEBUG] Motor: M1=180 M2=-180 M3=180 M4=-180
+[04:28:58.303] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:28:58.519] [DEBUG] Motor: M1=180 M2=-180 M3=180 M4=-180
+[04:28:58.718] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:28:59.071] [DEBUG] Motor: M1=180 M2=-180 M3=180 M4=-180
+[04:28:59.175] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:29:00.378] [DEBUG] Motor: M1=200 M2=200 M3=200 M4=200
+[04:29:01.514] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:29:02.359] [DEBUG] Motor: M1=-180 M2=180 M3=-180 M4=180
+[04:29:04.571] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:29:05.644] [DEBUG] Motor: M1=200 M2=200 M3=200 M4=200
+[04:29:07.313] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:29:08.974] [DEBUG] Motor: M1=-200 M2=-200 M3=-200 M4=-200
+[04:29:09.553] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:29:10.521] [DEBUG] Motor: M1=200 M2=200 M3=200 M4=200
+[04:29:11.085] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:29:11.360] [DEBUG] Motor: M1=200 M2=200 M3=200 M4=200
+[04:29:11.474] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:29:12.712] [DEBUG] Motor: M1=180 M2=-180 M3=180 M4=-180
+[04:29:12.778] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:29:13.036] [DEBUG] Motor: M1=180 M2=-180 M3=180 M4=-180
+[04:29:13.155] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:29:13.473] [DEBUG] Motor: M1=180 M2=-180 M3=180 M4=-180
+[04:29:13.723] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:29:14.107] [DEBUG] Motor: M1=180 M2=-180 M3=180 M4=-180
+[04:29:14.211] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:29:14.505] [DEBUG] Motor: M1=180 M2=-180 M3=180 M4=-180
+[04:29:14.583] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:29:14.918] [DEBUG] Motor: M1=180 M2=-180 M3=180 M4=-180
+[04:29:16.615] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:29:17.407] [DEBUG] Motor: M1=200 M2=200 M3=200 M4=200
+[04:29:17.505] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:29:17.599] [DEBUG] Motor: M1=200 M2=200 M3=200 M4=200
+[04:29:17.725] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:29:17.814] [DEBUG] Motor: M1=200 M2=200 M3=200 M4=200
+[04:29:17.876] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:29:18.729] [DEBUG] Motor: M1=-200 M2=-200 M3=-200 M4=-200
+[04:29:18.790] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:29:18.870] [DEBUG] Motor: M1=-200 M2=-200 M3=-200 M4=-200
+[04:29:18.965] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:29:19.356] [DEBUG] Motor: M1=180 M2=-180 M3=180 M4=-180
+[04:29:19.749] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:29:20.596] [DEBUG] Motor: M1=-180 M2=180 M3=-180 M4=180
+[04:29:23.099] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:29:24.110] [DEBUG] Motor: M1=200 M2=200 M3=200 M4=200
+[04:29:24.162] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:29:24.283] [DEBUG] Motor: M1=200 M2=200 M3=200 M4=200
+[04:29:24.364] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:29:24.454] [DEBUG] Motor: M1=200 M2=200 M3=200 M4=200
+[04:29:24.565] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:29:25.111] [DEBUG] Motor: M1=200 M2=200 M3=200 M4=200
+[04:29:25.195] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:29:25.326] [DEBUG] Motor: M1=200 M2=200 M3=200 M4=200
+[04:29:25.452] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:29:25.645] [DEBUG] Motor: M1=200 M2=200 M3=200 M4=200
+[04:29:25.752] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:29:27.220] [DEBUG] Motor: M1=-200 M2=-200 M3=-200 M4=-200
+[04:29:27.532] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:29:27.861] [DEBUG] Motor: M1=-200 M2=-200 M3=-200 M4=-200
+[04:29:28.069] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:29:28.473] [DEBUG] Motor: M1=-200 M2=-200 M3=-200 M4=-200
+[04:29:28.609] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:29:28.805] [DEBUG] Motor: M1=-200 M2=-200 M3=-200 M4=-200
+[04:29:29.587] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:29:30.053] [DEBUG] Motor: M1=200 M2=200 M3=200 M4=200
+[04:29:31.227] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:29:31.519] [DEBUG] Motor: M1=200 M2=200 M3=200 M4=200
+[04:29:31.643] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:29:32.735] [DEBUG] Motor: M1=-200 M2=-200 M3=-200 M4=-200
+[04:29:33.154] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:29:44.034] [DEBUG] Switched to tab: 📡 SENSOR MONITOR
+[04:29:44.255] [INFO] Sensor Monitor initialized
+[04:29:52.339] [DEBUG] Switched to tab: 🎮 MANUAL CONTROL
+[04:29:54.166] [DEBUG] Switched to tab: 📡 SENSOR MONITOR
+[04:30:00.983] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[04:30:01.163] [INFO] Auto Pilot initialized
+[04:30:07.819] [INFO] Mode changed to: OBSTACLE_AVOIDANCE
+[04:30:09.506] [OK] Auto Pilot started: OBSTACLE_AVOIDANCE
+[04:30:09.585] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:30:09.596] [INFO] [SAFETY_CHECK] EMERGENCY STOP - DANGEROUS OBSTACLE
+[04:30:09.612] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:30:09.642] [INFO] Auto Pilot stopped
+[04:30:24.298] [INFO] Mode changed to: LINE_FOLLOWER
+[04:30:27.212] [OK] Auto Pilot started: LINE_FOLLOWER
+[04:30:27.319] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:30:27.342] [INFO] [SAFETY_CHECK] EMERGENCY STOP - DANGEROUS OBSTACLE
+[04:30:27.406] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:30:27.494] [INFO] Auto Pilot stopped
+[04:30:30.422] [INFO] Mode changed to: WALL_FOLLOWER
+[04:30:33.237] [OK] Auto Pilot started: WALL_FOLLOWER
+[04:30:33.298] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:30:33.312] [INFO] [SAFETY_CHECK] EMERGENCY STOP - DANGEROUS OBSTACLE
+[04:30:33.323] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:30:33.376] [INFO] Auto Pilot stopped
+[04:30:34.666] [OK] Auto Pilot started: WALL_FOLLOWER
+[04:30:34.747] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:30:34.777] [INFO] [SAFETY_CHECK] EMERGENCY STOP - DANGEROUS OBSTACLE
+[04:30:34.815] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:30:34.884] [INFO] Auto Pilot stopped
+[04:30:35.505] [OK] Auto Pilot started: WALL_FOLLOWER
+[04:30:35.582] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:30:35.599] [INFO] [SAFETY_CHECK] EMERGENCY STOP - DANGEROUS OBSTACLE
+[04:30:35.615] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:30:35.667] [INFO] Auto Pilot stopped
+[04:30:36.616] [OK] Auto Pilot started: WALL_FOLLOWER
+[04:30:36.683] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:30:36.697] [INFO] [SAFETY_CHECK] EMERGENCY STOP - DANGEROUS OBSTACLE
+[04:30:36.711] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:30:36.750] [INFO] Auto Pilot stopped
+[04:30:37.340] [OK] Auto Pilot started: WALL_FOLLOWER
+[04:30:37.412] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:30:37.447] [INFO] [SAFETY_CHECK] EMERGENCY STOP - DANGEROUS OBSTACLE
+[04:30:37.464] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:30:37.511] [INFO] Auto Pilot stopped
+[04:30:38.079] [OK] Auto Pilot started: WALL_FOLLOWER
+[04:30:38.183] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:30:38.209] [INFO] [SAFETY_CHECK] EMERGENCY STOP - DANGEROUS OBSTACLE
+[04:30:38.240] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:30:38.314] [INFO] Auto Pilot stopped
+[04:30:38.782] [OK] Auto Pilot started: WALL_FOLLOWER
+[04:30:38.850] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:30:38.869] [INFO] [SAFETY_CHECK] EMERGENCY STOP - DANGEROUS OBSTACLE
+[04:30:38.889] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:30:38.933] [INFO] Auto Pilot stopped
+[04:30:39.610] [OK] Auto Pilot started: WALL_FOLLOWER
+[04:30:39.701] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:30:39.731] [INFO] [SAFETY_CHECK] EMERGENCY STOP - DANGEROUS OBSTACLE
+[04:30:39.766] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:30:39.872] [INFO] Auto Pilot stopped
+[04:30:45.516] [DEBUG] Switched to tab: ⚙️ CONFIGURATION
+[04:30:52.634] [WARN] Configuration reset to default
+[04:30:54.023] [INFO] Configuration saved
+[04:30:59.905] [DEBUG] Switched to tab: 📡 SENSOR MONITOR
+[04:31:01.260] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[04:31:01.351] [DEBUG] Switched to tab: 🎮 MANUAL CONTROL
+[04:31:02.494] [DEBUG] Switched to tab: 📡 SENSOR MONITOR
+[04:31:20.778] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[04:31:20.808] [INFO] Main Panel closing...
+[04:31:21.182] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:21.184] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:21.277] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:21.368] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:21.492] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:21.611] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:21.727] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:21.846] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:21.929] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:22.041] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:22.161] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:22.256] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:22.657] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:22.781] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:22.838] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:22.922] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:23.202] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:23.385] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:23.488] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:23.681] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:23.751] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:23.817] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:23.901] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:24.026] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:24.140] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:24.217] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:24.336] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:24.459] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:24.594] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:24.732] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:24.793] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:24.875] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:24.997] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:25.122] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:25.235] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:25.311] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:25.451] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:25.540] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:25.665] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:25.775] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:25.868] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:26.027] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:26.095] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:26.250] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:26.359] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:26.422] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:26.867] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:26.967] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:27.125] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:27.227] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:27.291] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:27.454] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:27.551] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:27.638] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:27.726] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:27.842] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:27.934] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:28.077] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:28.233] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:28.302] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:28.453] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:28.557] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:28.775] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:28.973] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:29.312] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:29.433] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:29.744] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:29.790] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:29.840] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:29.908] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:30.076] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:30.170] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:30.245] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:30.388] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:30.498] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:30.598] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:30.897] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:30.923] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:30.948] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:31.043] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:31.176] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:31.256] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:31.368] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:31.491] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:31.571] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:31.701] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:31.783] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:31.938] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:32.037] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:32.090] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:32.252] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:32.343] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:32.454] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:32.636] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:32.753] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:32.843] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:32.909] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:33.002] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:33.148] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:33.258] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:33.869] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:33.941] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:33.999] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:34.095] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:34.211] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:34.435] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:34.451] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:34.543] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:34.858] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:34.923] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:35.006] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:35.128] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:35.221] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:35.310] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:35.396] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:35.528] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:35.659] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:35.835] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:35.999] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:36.083] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:36.167] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:36.263] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:36.392] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:36.482] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:36.682] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:36.747] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:36.976] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:37.024] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:37.110] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:37.156] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:37.271] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:37.367] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:37.576] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:37.687] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:37.702] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:37.790] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:37.923] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:38.049] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:38.133] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:38.237] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:38.342] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:38.477] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:38.619] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:38.716] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:38.835] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:38.898] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:38.992] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:39.112] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:39.252] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:39.358] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:39.455] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:39.584] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:39.705] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:39.807] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:39.946] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:40.159] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:40.185] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:40.259] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:40.387] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:40.465] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:40.549] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:40.661] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:40.813] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:40.899] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:40.983] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:41.129] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:41.203] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:41.323] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:41.502] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:41.516] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:41.615] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:41.746] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:41.943] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:41.959] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:42.044] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:42.197] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:42.376] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:42.454] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:42.581] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:42.810] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:42.826] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:42.874] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:43.107] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:43.198] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:43.420] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:43.506] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:43.534] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:43.603] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:43.847] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:43.885] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:43.934] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:44.067] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:44.178] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:44.306] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:44.395] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:44.514] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:44.601] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:44.772] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:44.840] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:44.897] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:45.044] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:45.210] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:45.236] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:45.461] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:45.542] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:45.579] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:45.700] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:45.807] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:45.946] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:46.002] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:46.109] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:46.259] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:46.327] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:46.431] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:46.578] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:46.655] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:46.993] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:47.067] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:47.220] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:47.267] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:47.310] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:47.374] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:47.430] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:47.526] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:47.668] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:47.797] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:47.893] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:47.972] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:48.102] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:48.202] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:48.330] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:48.420] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:48.550] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:48.650] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:48.733] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:48.871] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:48.955] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:49.059] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:49.200] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:49.303] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:49.425] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:49.493] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:49.642] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:49.742] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:49.810] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:49.959] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:50.041] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:50.323] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:50.340] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:50.444] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:50.494] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:50.685] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:50.793] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:50.847] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:50.978] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:51.097] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:51.168] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:51.285] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:51.386] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:51.490] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:51.590] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:51.688] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:51.831] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:51.929] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:52.045] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:52.120] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:52.292] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:52.396] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:52.479] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:52.588] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:52.716] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:52.791] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:52.987] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:53.089] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:53.153] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:53.235] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:53.410] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:53.472] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:53.568] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:53.681] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:53.782] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:53.913] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:54.026] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:54.122] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:54.230] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:54.413] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:54.505] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:54.591] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:54.696] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:54.777] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:54.925] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:55.002] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:55.115] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:55.251] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:56.793] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:56.875] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:56.905] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:57.368] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:57.809] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:57.997] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:58.522] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:58.662] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:58.663] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:58.663] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:58.674] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:58.676] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:58.685] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:59.071] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:59.153] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:59.415] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:59.453] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:59.534] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:59.612] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:59.690] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:31:59.793] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:01.425] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:01.594] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:01.750] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:01.810] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:01.893] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:02.062] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:02.157] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:02.224] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:02.314] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:02.405] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:02.595] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:02.681] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:02.756] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:02.891] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:02.957] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:03.105] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:03.208] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:03.291] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:03.424] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:03.537] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:03.646] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:03.729] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:03.837] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:03.968] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:04.050] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:04.198] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:04.294] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:04.427] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:04.507] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:04.638] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:04.713] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:05.075] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:05.090] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:05.177] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:05.228] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:05.280] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:05.452] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:05.515] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:05.613] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:05.791] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:05.881] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:05.921] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:06.101] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:06.222] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:06.275] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:06.388] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:06.491] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:06.627] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:06.721] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:06.879] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:07.054] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:07.216] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:07.253] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:07.268] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:07.342] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:07.555] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:07.619] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:07.750] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:07.795] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:07.909] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:08.019] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:08.142] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:08.232] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:08.330] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:08.482] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:08.625] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:08.755] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:08.849] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:08.972] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:09.027] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:09.082] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:09.320] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:09.406] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:09.472] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:09.552] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:09.666] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:09.799] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:09.947] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:10.015] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:10.180] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:10.255] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:10.331] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:10.420] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:10.559] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:10.683] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:10.783] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:10.914] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:11.001] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:11.098] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:11.193] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:11.302] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:11.387] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:11.513] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:11.709] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:11.825] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:11.913] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:12.021] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:12.129] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:12.211] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:12.356] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:12.560] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:12.649] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:12.891] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:12.982] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:13.097] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:13.150] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:13.253] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:13.390] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:13.490] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:13.689] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:13.873] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:13.951] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:14.275] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:14.432] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:14.507] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:14.606] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:14.685] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:14.863] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:14.968] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:15.053] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:15.209] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:15.375] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:15.437] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:15.643] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:15.767] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:15.841] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:15.906] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:15.994] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:16.114] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:16.401] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:16.469] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:16.581] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:16.655] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:16.758] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:16.928] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:17.030] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:17.108] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:17.276] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:17.377] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:17.493] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:17.705] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:17.817] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:17.870] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:18.012] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:18.175] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:18.387] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:18.463] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:18.519] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:18.789] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:18.959] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:19.078] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:19.180] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:19.281] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:19.399] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:19.566] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:19.704] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:19.751] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:19.919] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:20.160] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:20.292] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:20.347] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:20.450] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:20.489] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:20.642] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:20.809] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:20.950] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:20.953] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:21.067] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:21.124] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:21.284] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:21.380] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:21.443] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:21.575] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:21.696] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:21.821] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:21.901] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:22.006] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:22.255] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:22.331] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:22.388] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:22.483] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:22.625] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:22.696] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:22.781] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:22.917] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:23.005] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:23.208] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:23.280] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:23.385] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:23.428] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:23.591] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:23.680] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:23.816] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:23.896] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:23.988] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:24.099] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:24.256] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:24.305] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:24.406] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:24.648] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:24.769] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:24.829] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:24.945] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:25.091] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:25.187] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:25.300] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:25.389] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:25.483] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:25.605] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:25.748] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:25.867] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:25.951] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:26.043] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:26.159] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:26.274] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:26.401] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:26.524] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:26.583] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:26.696] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:26.875] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:27.017] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:27.087] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:27.155] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:27.367] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:27.419] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:27.526] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:27.618] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:27.779] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:27.863] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:27.911] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:28.029] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:28.215] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:28.324] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:28.365] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:28.442] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:28.587] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:28.754] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:28.813] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:28.914] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:29.116] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:29.182] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:29.409] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:29.534] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:29.611] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:29.722] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:29.796] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:29.986] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:30.094] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:30.261] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:30.296] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:30.389] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:30.460] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:30.643] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:30.781] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:30.842] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:30.896] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:31.017] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:31.155] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:31.411] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:31.574] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:31.636] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:31.786] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:31.910] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:32.092] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:32.255] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:32.366] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:32.427] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:32.578] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:32.725] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:32.872] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:32.983] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:33.118] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:33.276] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:33.413] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:33.430] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:33.683] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:33.802] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:33.941] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:33.996] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:34.063] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:34.186] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:34.303] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:34.387] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:34.521] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:34.646] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:34.794] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:34.913] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:35.002] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:35.086] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:35.234] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:35.359] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:35.435] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:35.491] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:35.672] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:35.758] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:35.858] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:35.983] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:36.087] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:36.161] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:36.361] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:36.466] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:36.530] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:36.613] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:36.775] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:36.904] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:37.016] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:37.078] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:37.149] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:37.352] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:37.440] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:37.553] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:37.638] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:37.873] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:38.048] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:38.075] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:38.193] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:38.377] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:38.517] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:38.662] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:38.787] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:38.875] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:39.006] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:39.179] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:39.228] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:39.323] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:39.483] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:39.590] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:39.675] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:39.876] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:40.102] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:40.153] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:40.237] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:40.368] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:40.496] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:40.533] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:40.736] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:40.811] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:40.894] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:40.959] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:41.123] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:41.281] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:41.368] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:41.402] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:41.587] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:41.650] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:41.771] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:41.883] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:42.193] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:42.223] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:42.316] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:42.449] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:42.538] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:42.672] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:42.768] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:42.869] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:42.952] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:43.042] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:43.235] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:43.302] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:43.464] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:43.545] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:43.609] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:43.790] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:43.948] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:44.024] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:44.112] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:44.248] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:44.269] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:44.337] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:44.558] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:44.671] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:46.258] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:46.501] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:46.768] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:46.966] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:46.995] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:47.133] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:47.158] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:47.286] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:47.417] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:47.837] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:47.841] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:47.886] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:47.887] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:47.903] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:47.939] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:48.024] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:48.136] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:48.215] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:48.369] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:48.560] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:48.577] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:48.638] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:48.786] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:48.921] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:49.074] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:49.151] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:49.213] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:49.306] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:49.420] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:49.533] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:49.641] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:49.811] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:49.862] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:50.000] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:50.115] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:50.222] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:50.304] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:50.492] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:50.653] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:50.699] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:50.786] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:50.832] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:51.058] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:51.197] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:51.353] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:51.482] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:51.583] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:51.677] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:51.729] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:51.859] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:52.011] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:52.117] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:52.202] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:52.259] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:52.387] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:52.519] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:52.648] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:52.740] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:52.812] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:52.943] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:53.050] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:53.190] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:53.269] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:53.400] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:53.510] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:53.589] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:53.698] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:53.846] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:53.992] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:54.076] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:54.131] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:54.276] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:54.359] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:54.465] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:54.590] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:54.699] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:54.836] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:54.903] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:55.041] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:55.144] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:55.224] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:55.381] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:55.586] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:55.621] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:55.727] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:55.794] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:55.923] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:56.052] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:56.201] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:56.290] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:56.359] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:56.428] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:56.622] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:56.772] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:56.908] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:56.995] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:57.137] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:57.214] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:57.329] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:57.454] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:57.578] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:57.683] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:57.784] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:57.854] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:58.002] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:58.107] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:58.215] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:58.306] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:58.476] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:58.543] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:58.653] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:58.724] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:58.913] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:59.016] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:59.078] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:59.214] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:59.291] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:59.419] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:59.561] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:59.635] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:59.729] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:32:59.862] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:00.026] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:00.100] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:00.187] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:00.375] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:00.436] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:00.482] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:00.598] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:00.697] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:00.837] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:00.931] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:01.059] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:01.207] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:01.274] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:01.384] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:01.507] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:01.568] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:01.767] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:01.817] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:01.961] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:02.050] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:02.147] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:02.237] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:02.381] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:02.482] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:02.563] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:02.678] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:02.780] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:02.892] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:03.014] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:03.123] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:03.226] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:03.361] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:03.521] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:03.558] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:03.740] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:03.784] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:03.911] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:04.016] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:04.168] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:04.279] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:04.367] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:04.398] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:04.563] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:04.711] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:04.763] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:04.911] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:05.044] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:05.089] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:05.261] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:05.374] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:05.511] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:05.558] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:05.613] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:05.734] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:05.841] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:06.051] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:06.160] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:06.245] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:06.286] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:06.542] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:06.610] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:06.710] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:06.806] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:06.851] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:06.987] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:07.243] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:07.243] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:07.351] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:07.408] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:07.485] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:07.610] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:07.735] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:07.841] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:07.953] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:08.063] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:08.189] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:08.268] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:08.392] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:08.557] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:08.653] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:08.763] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:09.056] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:10.384] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:10.457] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:10.851] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:10.851] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:11.152] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:11.625] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:11.625] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:11.644] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:11.702] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:11.983] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:12.059] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:12.216] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:12.284] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:12.318] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:12.657] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:12.738] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:12.740] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:12.816] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:12.909] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:12.943] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:13.054] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:13.163] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:13.263] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:13.379] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:13.485] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:13.602] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:13.712] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:13.813] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:13.943] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:14.136] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:14.371] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:14.591] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:14.603] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:14.618] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:14.673] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:14.953] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:15.194] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:15.194] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:15.231] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:15.263] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:15.429] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:15.533] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:15.574] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:15.823] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:15.863] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:15.942] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:16.043] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:16.234] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:17.759] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:17.912] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:17.957] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:18.057] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:18.084] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:18.310] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:18.563] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:19.026] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:19.026] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:19.181] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:19.252] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:19.399] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:19.638] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:19.649] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:19.871] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:20.204] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:20.284] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:20.428] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:20.552] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:20.774] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:21.061] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:21.220] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:21.262] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:21.283] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:21.440] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[04:33:21.490] [ERROR] Read error: Unable to read data from the transport connection: A blocking operation was interrupted by a call to WSACancelBlockingCall.
+[04:33:21.504] [ERROR] Read error: Not connected

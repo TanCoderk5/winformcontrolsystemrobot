@@ -1,0 +1,22 @@
+[07:04:57.114] [INFO] Child forms will be loaded on demand
+[07:04:57.128] [OK] Main Panel initialized
+[07:04:57.131] [INFO] Connected to: TCP 192.168.1.150:1502 (Slave 1)
+[07:04:58.410] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[07:04:58.471] [INFO] Auto Pilot initialized
+[07:05:18.654] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:05:18.669] [INFO] Main Panel closing...
+[07:05:18.775] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:05:18.837] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:05:18.941] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:05:19.049] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:05:19.160] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:05:19.263] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:05:19.383] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:05:19.497] [ERROR] ReadTimer error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:05:19.605] [ERROR] ReadTimer error: Not connected
+[07:05:19.714] [ERROR] ReadTimer error: Not connected
+[07:05:19.826] [ERROR] ReadTimer error: Not connected
+[07:05:19.938] [ERROR] ReadTimer error: Not connected
+[07:05:20.042] [ERROR] ReadTimer error: Not connected
+[07:05:20.158] [ERROR] ReadTimer error: Not connected
+[07:05:20.265] [ERROR] ReadTimer error: Not connected

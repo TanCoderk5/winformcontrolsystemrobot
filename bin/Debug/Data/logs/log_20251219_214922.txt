@@ -1,0 +1,62 @@
+[21:49:22.199] [INFO] Child forms will be loaded on demand
+[21:49:22.204] [OK] Main Panel initialized
+[21:49:22.213] [INFO] Connected to: TCP 192.168.1.150:1502 (Slave 1)
+[21:49:23.306] [DEBUG] Switched to tab: 🎮 MANUAL
+[21:49:23.437] [INFO] Motor scales applied: M1:1.00 M2:1.00 M3:1.25 M4:1.00
+[21:49:23.441] [INFO] Manual Control initialized
+[21:49:23.780] [DEBUG] Switched to tab: 📡 SENSORS
+[21:49:23.851] [INFO] Sensor Monitor initialized
+[21:49:24.832] [DEBUG] Switched to tab: 🎮 MANUAL
+[21:49:25.416] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[21:49:26.482] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:49:27.163] [DEBUG] Motor: M1=-200 M2=-200 M3=-250 M4=-200
+[21:49:27.801] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:49:28.263] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[21:49:28.636] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:49:29.080] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[21:49:29.418] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:49:29.616] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[21:49:29.660] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:49:29.770] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[21:49:29.850] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:49:29.940] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[21:49:30.017] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:49:30.085] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[21:49:30.490] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:49:31.088] [DEBUG] Motor: M1=-200 M2=-200 M3=-250 M4=-200
+[21:49:31.156] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:49:31.563] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[21:49:31.627] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:49:31.737] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[21:49:31.815] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:49:31.894] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[21:49:31.988] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:49:32.326] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[21:49:33.393] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:49:33.985] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[21:49:34.471] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:50:02.750] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[21:50:03.008] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:50:03.385] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[21:50:04.043] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:50:04.517] [DEBUG] Switched to tab: 📡 SENSORS
+[21:50:06.942] [DEBUG] Switched to tab: 📊 DASHBOARD
+[21:50:32.974] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[21:50:32.986] [INFO] Main Panel closing...
+[21:50:33.120] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[21:50:33.151] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[21:50:33.209] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[21:50:33.357] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[21:50:33.440] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[21:50:33.539] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[21:50:33.658] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[21:50:33.757] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[21:50:33.866] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[21:50:33.992] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[21:50:34.091] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[21:50:34.205] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[21:50:34.306] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[21:50:34.425] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[21:50:34.544] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[21:50:36.651] [ERROR] Read error: Unable to read data from the transport connection: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+[21:50:39.584] [ERROR] Read error: Unable to read data from the transport connection: A blocking operation was interrupted by a call to WSACancelBlockingCall.

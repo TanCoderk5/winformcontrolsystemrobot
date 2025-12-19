@@ -1,0 +1,520 @@
+[04:27:04.655] [INFO] Child forms will be loaded on demand
+[04:27:04.674] [OK] Main Panel initialized
+[04:27:04.681] [INFO] Connected to: TCP 192.168.1.150:1502 (Slave 1)
+[04:27:09.377] [DEBUG] Switched to tab: 🎮 MANUAL CONTROL
+[04:27:09.509] [INFO] Manual Control initialized
+[04:27:17.496] [ERROR] Motor Error: SetEnable error: The operation is not allowed on non-connected sockets.
+[04:27:17.512] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:17.992] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:18.832] [ERROR] Motor Error: SetEnable error: The operation is not allowed on non-connected sockets.
+[04:27:18.846] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:19.143] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:20.187] [ERROR] Motor Error: SetEnable error: The operation is not allowed on non-connected sockets.
+[04:27:20.206] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:20.303] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:25.600] [ERROR] Motor Error: SetEnable error: The operation is not allowed on non-connected sockets.
+[04:27:25.617] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:26.026] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:26.421] [ERROR] Motor Error: SetEnable error: The operation is not allowed on non-connected sockets.
+[04:27:26.449] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:26.517] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:29.826] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:29.829] [WARN] EMERGENCY STOP!
+[04:27:31.444] [ERROR] Motor Error: SetEnable error: The operation is not allowed on non-connected sockets.
+[04:27:31.460] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:31.637] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:31.928] [ERROR] Motor Error: SetEnable error: The operation is not allowed on non-connected sockets.
+[04:27:31.949] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:32.030] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:33.003] [ERROR] Motor Error: SetEnable error: The operation is not allowed on non-connected sockets.
+[04:27:33.017] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:33.105] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:33.525] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:39.463] [DEBUG] Switched to tab: 📡 SENSOR MONITOR
+[04:27:39.550] [INFO] Sensor Monitor initialized
+[04:27:39.767] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:39.969] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:40.032] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:40.221] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:40.320] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:40.368] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:40.493] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:40.627] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:40.677] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:40.832] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:40.920] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:41.005] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:41.092] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:41.199] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:41.314] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:41.417] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:41.526] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:41.645] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:41.749] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:41.868] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:41.985] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:42.076] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:42.186] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:42.296] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:42.417] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:42.518] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:42.625] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:42.738] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:42.849] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:42.956] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:43.065] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:43.172] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:43.282] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:43.388] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:43.509] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:43.653] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:43.780] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:43.837] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:44.005] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:44.162] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:44.336] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:44.485] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:44.546] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:44.729] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:44.810] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:44.972] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:44.982] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:45.109] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:45.180] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:45.278] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:45.440] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:45.599] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:45.659] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:45.744] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:45.799] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:45.905] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:46.066] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:46.178] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:46.266] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:46.339] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:46.452] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:46.557] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:46.667] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:46.778] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:46.894] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:47.032] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:47.102] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:47.265] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:47.392] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:47.453] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:47.585] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:47.668] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:47.771] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:47.886] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:47.996] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:48.096] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:48.214] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:48.337] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:48.444] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[04:27:48.516] [INFO] Auto Pilot initialized
+[04:27:48.628] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:48.790] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:48.839] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:49.027] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:49.128] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:49.328] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:49.438] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:49.446] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:49.482] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:49.566] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:49.687] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:49.779] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:49.904] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:50.014] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:50.125] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:50.237] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:50.367] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:50.562] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:50.697] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:50.977] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:51.175] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:51.300] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:51.322] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:51.480] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:51.990] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:52.112] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:52.197] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:52.298] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:52.538] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:52.588] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:52.708] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:52.779] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:52.908] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:52.943] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:53.065] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:53.285] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:53.319] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:53.393] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:53.521] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:53.712] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:53.785] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:53.793] [INFO] Mode changed to: WALL_FOLLOWER
+[04:27:53.867] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:53.968] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:54.067] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:54.173] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:54.265] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:54.480] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:54.530] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:54.615] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:54.676] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:54.796] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:54.936] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:55.047] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:55.213] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:55.254] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:55.395] [OK] Auto Pilot started: WALL_FOLLOWER
+[04:27:55.444] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:55.484] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:55.497] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:55.518] [INFO] [WALL_FOLLOWER_LEFT] SEARCHING WALL
+[04:27:55.597] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:55.601] [INFO] [WALL_FOLLOWER_LEFT] SEARCHING WALL
+[04:27:55.614] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:55.623] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:55.627] [INFO] [WALL_FOLLOWER_LEFT] SEARCHING WALL
+[04:27:55.698] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:55.720] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:55.738] [INFO] [WALL_FOLLOWER_LEFT] SEARCHING WALL
+[04:27:55.810] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:55.834] [INFO] [WALL_FOLLOWER_LEFT] SEARCHING WALL
+[04:27:55.886] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:55.895] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:55.899] [INFO] [WALL_FOLLOWER_LEFT] SEARCHING WALL
+[04:27:55.965] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:55.971] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:56.004] [INFO] [WALL_FOLLOWER_LEFT] SEARCHING WALL
+[04:27:56.047] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:56.080] [INFO] [WALL_FOLLOWER_LEFT] SEARCHING WALL
+[04:27:56.093] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:56.142] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:56.177] [INFO] [WALL_FOLLOWER_LEFT] SEARCHING WALL
+[04:27:56.238] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:56.260] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:56.295] [INFO] [WALL_FOLLOWER_LEFT] SEARCHING WALL
+[04:27:56.346] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:56.353] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:56.356] [INFO] [WALL_FOLLOWER_LEFT] SEARCHING WALL
+[04:27:56.434] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:56.459] [INFO] [WALL_FOLLOWER_LEFT] SEARCHING WALL
+[04:27:56.473] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:56.499] [INFO] [WALL_FOLLOWER_LEFT] SEARCHING WALL
+[04:27:56.510] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:56.520] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:56.526] [INFO] [WALL_FOLLOWER_LEFT] SEARCHING WALL
+[04:27:56.610] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:56.631] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:56.656] [INFO] [WALL_FOLLOWER_LEFT] SEARCHING WALL
+[04:27:56.719] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:56.756] [INFO] [WALL_FOLLOWER_LEFT] SEARCHING WALL
+[04:27:56.782] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:56.813] [INFO] [WALL_FOLLOWER_LEFT] SEARCHING WALL
+[04:27:56.813] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:56.901] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:56.905] [INFO] [WALL_FOLLOWER_LEFT] SEARCHING WALL
+[04:27:56.984] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:56.989] [INFO] [WALL_FOLLOWER_LEFT] SEARCHING WALL
+[04:27:57.020] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:57.134] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:57.140] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:57.161] [INFO] [WALL_FOLLOWER_LEFT] SEARCHING WALL
+[04:27:57.207] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:57.261] [INFO] [WALL_FOLLOWER_LEFT] SEARCHING WALL
+[04:27:57.298] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:57.309] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:57.313] [INFO] [WALL_FOLLOWER_LEFT] SEARCHING WALL
+[04:27:57.383] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:57.388] [INFO] [WALL_FOLLOWER_LEFT] SEARCHING WALL
+[04:27:57.435] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:57.451] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:57.527] [INFO] [WALL_FOLLOWER_LEFT] SEARCHING WALL
+[04:27:57.572] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:57.585] [WARN] Auto Pilot paused
+[04:27:57.606] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:57.659] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:57.884] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:57.935] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:58.004] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:58.124] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:58.177] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:58.483] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:58.516] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:58.547] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:27:58.564] [INFO] Auto Pilot stopped
+[04:27:58.750] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:58.955] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:58.989] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:59.076] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:59.180] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:59.305] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:59.470] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:59.641] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:59.767] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:59.855] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:27:59.976] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:00.057] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:00.155] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:00.505] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:00.586] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:00.631] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:00.813] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:00.867] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:00.937] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:01.038] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:01.130] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:01.300] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:01.360] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:01.560] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:01.622] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:01.768] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:01.842] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:01.896] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:02.032] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:02.153] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:02.254] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:02.368] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:02.500] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:02.575] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:02.719] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:02.881] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:02.931] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:03.070] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:03.181] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:03.233] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:03.435] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:03.584] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:03.650] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:03.805] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:03.919] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:04.064] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:04.156] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:04.239] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:04.378] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:04.490] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:04.582] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:04.676] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:04.816] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:04.872] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:05.046] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:05.123] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:05.204] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:05.328] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:05.419] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:05.572] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:05.805] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:05.843] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:05.922] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:06.013] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:06.143] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:06.171] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:06.365] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:06.410] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:06.521] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:06.673] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:06.760] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:06.869] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:07.022] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:07.110] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:07.219] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:07.309] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:07.414] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:07.505] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:07.644] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:07.741] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:28:07.743] [WARN] EMERGENCY STOP activated!
+[04:28:07.818] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:07.873] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:07.983] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:08.126] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:08.189] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:08.288] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:08.400] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:08.476] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:08.590] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:08.739] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:08.836] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:08.972] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:09.053] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:09.130] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:09.248] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:09.352] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:09.399] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:28:09.403] [WARN] EMERGENCY STOP activated!
+[04:28:09.506] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:09.612] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:09.775] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:09.821] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:09.907] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:10.035] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:10.163] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:10.232] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:10.290] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:28:10.293] [WARN] EMERGENCY STOP activated!
+[04:28:10.396] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:10.508] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:10.603] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:10.678] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:10.845] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:10.985] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:11.033] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:11.083] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:11.254] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:11.340] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:11.524] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:11.755] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:11.796] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:11.890] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:12.128] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:12.235] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:12.489] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:12.610] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:12.773] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:12.830] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:12.890] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:12.993] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:13.094] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:13.156] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:13.330] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:13.452] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:13.517] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:13.680] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:13.746] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:13.929] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:13.965] [ERROR] Motor Error: SetMotor error: The operation is not allowed on non-connected sockets.
+[04:28:13.971] [INFO] Main Panel closing...
+[04:28:14.151] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:14.204] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:14.438] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:14.533] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:14.683] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:14.734] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:14.864] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:15.029] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:15.048] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:15.220] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:15.238] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:15.387] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:15.509] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:15.620] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:15.759] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:15.857] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:15.969] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:16.023] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:16.177] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:16.281] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:16.376] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:16.557] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:16.602] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:16.706] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:16.800] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:16.935] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:17.014] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:17.140] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:17.245] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:17.390] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:17.478] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:17.598] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:17.725] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:17.758] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:17.911] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:18.020] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:18.131] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:18.326] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:18.374] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:18.417] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:18.563] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:19.023] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:19.039] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:19.099] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:19.259] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:19.365] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:19.433] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:19.563] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:19.654] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:19.814] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:19.884] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:19.997] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:20.098] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:20.310] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:20.388] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:20.514] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:20.814] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:20.864] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:20.987] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:21.151] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:21.384] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:21.449] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:21.523] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:21.621] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:21.748] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:21.927] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:22.051] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:22.232] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:22.358] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:22.471] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:22.665] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:22.735] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:22.835] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:22.880] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:22.938] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:23.060] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:23.173] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:23.266] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:23.407] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:23.487] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:23.602] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:23.683] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:23.891] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:23.943] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:24.155] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:24.376] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:24.511] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:24.732] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:24.793] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:24.896] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:25.019] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:25.159] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:25.229] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:25.381] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:25.454] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:25.565] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:25.653] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:25.796] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:25.902] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:25.986] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:26.188] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:26.255] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:26.324] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:26.457] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:26.550] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:26.647] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:26.887] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:27.065] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:27.228] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:27.407] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:27.550] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:27.635] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:27.661] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:27.937] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:28.011] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:28.064] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:28.171] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:28.325] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:28.389] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:28.455] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:28.619] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:28.769] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:29.082] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:29.257] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:29.378] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:29.552] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:29.805] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:29.922] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:30.165] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:30.292] [ERROR] Read error: The operation is not allowed on non-connected sockets.
+[04:28:30.441] [ERROR] Read error: The operation is not allowed on non-connected sockets.

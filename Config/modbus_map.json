@@ -1,0 +1,28 @@
+{
+  "input_registers": {
+    "rpm_m1": 0,
+    "rpm_m2": 1,
+    "enc1_lo": 4,
+    "enc1_hi": 5,
+    "enc2_lo": 6,
+    "enc2_hi": 7,
+    "ldr_left": 10,
+    "ldr_right": 11,
+    "acc_x": 20,
+    "acc_y": 21,
+    "acc_z": 22,
+    "mag_x": 23,
+    "mag_y": 24,
+    "mag_z": 25,
+    "us_front": 30,
+    "us_left": 31,
+    "us_right": 32
+  },
+  "holding_registers": {
+    "m1_pwm": 0,
+    "m2_pwm": 1,
+    "m3_pwm": 2,
+    "m4_pwm": 3,
+    "enable": 10
+  }
+}
