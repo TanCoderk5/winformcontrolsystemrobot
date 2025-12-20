@@ -1,0 +1,5 @@
+[07:10:08.560] [INFO] Child forms will be loaded on demand
+[07:10:08.570] [OK] Main Panel initialized
+[07:10:08.575] [INFO] Connected to: TCP 192.168.1.150:1502 (Slave 1)
+[07:10:09.605] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[07:10:09.675] [INFO] Auto Pilot initialized

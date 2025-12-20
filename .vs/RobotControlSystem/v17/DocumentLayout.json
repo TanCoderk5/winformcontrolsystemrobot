@@ -1,28 +1,7 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\ROTBOT CAR\\RobotControlSystem\\",
-  "Documents": [
-    {
-      "AbsoluteMoniker": "D:0:0:{30C40428-016F-4F66-B1BB-A91B9AFD47E3}|RobotControlSystem.csproj|c:\\rotbot car\\robotcontrolsystem\\core\\sensordata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{30C40428-016F-4F66-B1BB-A91B9AFD47E3}|RobotControlSystem.csproj|solutionrelative:core\\sensordata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{30C40428-016F-4F66-B1BB-A91B9AFD47E3}|RobotControlSystem.csproj|c:\\rotbot car\\robotcontrolsystem\\core\\motorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{30C40428-016F-4F66-B1BB-A91B9AFD47E3}|RobotControlSystem.csproj|solutionrelative:core\\motorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{30C40428-016F-4F66-B1BB-A91B9AFD47E3}|RobotControlSystem.csproj|c:\\rotbot car\\robotcontrolsystem\\core\\modbusmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{30C40428-016F-4F66-B1BB-A91B9AFD47E3}|RobotControlSystem.csproj|solutionrelative:core\\modbusmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{30C40428-016F-4F66-B1BB-A91B9AFD47E3}|RobotControlSystem.csproj|c:\\rotbot car\\robotcontrolsystem\\core\\autopilotengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{30C40428-016F-4F66-B1BB-A91B9AFD47E3}|RobotControlSystem.csproj|solutionrelative:core\\autopilotengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{30C40428-016F-4F66-B1BB-A91B9AFD47E3}|RobotControlSystem.csproj|c:\\rotbot car\\robotcontrolsystem\\forms\\frmautopilot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{30C40428-016F-4F66-B1BB-A91B9AFD47E3}|RobotControlSystem.csproj|solutionrelative:forms\\frmautopilot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    }
-  ],
+  "Documents": [],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -30,21 +9,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 260,
-          "SelectedChildIndex": 17,
+          "SelectedChildIndex": -1,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "FrmAutoPilot.cs",
-              "DocumentMoniker": "C:\\ROTBOT CAR\\RobotControlSystem\\Forms\\FrmAutoPilot.cs",
-              "RelativeDocumentMoniker": "Forms\\FrmAutoPilot.cs",
-              "ToolTip": "C:\\ROTBOT CAR\\RobotControlSystem\\Forms\\FrmAutoPilot.cs",
-              "RelativeToolTip": "Forms\\FrmAutoPilot.cs",
-              "ViewState": "AQIAAMMCAAAAAAAAAADwvwMDAAABAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-19T21:57:52.358Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:5:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
@@ -104,58 +70,6 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "MotorController.cs",
-              "DocumentMoniker": "C:\\ROTBOT CAR\\RobotControlSystem\\Core\\MotorController.cs",
-              "RelativeDocumentMoniker": "Core\\MotorController.cs",
-              "ToolTip": "C:\\ROTBOT CAR\\RobotControlSystem\\Core\\MotorController.cs",
-              "RelativeToolTip": "Core\\MotorController.cs",
-              "ViewState": "AQIAABgBAAAAAAAAAAAuwFIBAAABAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-19T20:58:48.118Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "SensorData.cs",
-              "DocumentMoniker": "C:\\ROTBOT CAR\\RobotControlSystem\\Core\\SensorData.cs",
-              "RelativeDocumentMoniker": "Core\\SensorData.cs",
-              "ToolTip": "C:\\ROTBOT CAR\\RobotControlSystem\\Core\\SensorData.cs",
-              "RelativeToolTip": "Core\\SensorData.cs",
-              "ViewState": "AQIAAJAAAAAAAAAAAAAiwLUAAAA7AAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-19T20:58:43.662Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "AutoPilotEngine.cs",
-              "DocumentMoniker": "C:\\ROTBOT CAR\\RobotControlSystem\\Core\\AutoPilotEngine.cs",
-              "RelativeDocumentMoniker": "Core\\AutoPilotEngine.cs",
-              "ToolTip": "C:\\ROTBOT CAR\\RobotControlSystem\\Core\\AutoPilotEngine.cs",
-              "RelativeToolTip": "Core\\AutoPilotEngine.cs",
-              "ViewState": "AQIAAMUBAAAAAAAAAAAswAICAAABAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-19T20:58:37.052Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "ModbusManager.cs",
-              "DocumentMoniker": "C:\\ROTBOT CAR\\RobotControlSystem\\Core\\ModbusManager.cs",
-              "RelativeDocumentMoniker": "Core\\ModbusManager.cs",
-              "ToolTip": "C:\\ROTBOT CAR\\RobotControlSystem\\Core\\ModbusManager.cs",
-              "RelativeToolTip": "Core\\ModbusManager.cs",
-              "ViewState": "AQIAAEoBAAAAAAAAAAAkwHABAABFAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-19T20:39:19.207Z",
-              "EditorCaption": ""
             }
           ]
         }

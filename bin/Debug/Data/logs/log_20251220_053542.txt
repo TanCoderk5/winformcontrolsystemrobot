@@ -1,0 +1,21 @@
+[05:35:42.403] [INFO] Child forms will be loaded on demand
+[05:35:42.410] [OK] Main Panel initialized
+[05:35:42.413] [INFO] Connected to: TCP 192.168.1.150:1502 (Slave 1)
+[05:35:43.458] [DEBUG] Switched to tab: 📡 SENSORS
+[05:35:43.534] [INFO] Sensor Monitor initialized
+[05:35:45.215] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[05:35:45.271] [INFO] Auto Pilot initialized
+[05:36:19.794] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[05:36:19.882] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[05:36:20.052] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[05:36:20.073] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[05:36:20.087] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[05:36:20.121] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[05:36:20.290] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[05:36:20.325] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[05:37:05.210] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[05:37:05.321] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[05:37:05.440] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[05:37:05.471] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[05:37:05.591] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[05:37:05.703] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout

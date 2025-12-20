@@ -166,7 +166,7 @@ namespace RobotControlSystem.Forms
                     g.DrawLine(gridPen, i, 0, i, rect.Height);
             }
 
-            // Legend (ĐÃ BỎ US_FRONT)
+            // Legend
             int legendY = 10;
             g.FillRectangle(new SolidBrush(ColorScheme.Chart.RPM_M1), 10, legendY, 15, 15);
             g.DrawString("RPM M1", new Font("Segoe UI", 9), Brushes.White, 30, legendY);
@@ -276,7 +276,7 @@ namespace RobotControlSystem.Forms
             _dgvMotors.Rows.Add("M4", "0.0", "-", "-", "N/A");
         }
 
-        // ===== ULTRASONIC PANEL (ĐÃ BỎ FRONT) =====
+        // ===== ULTRASONIC PANEL (ĐÃ THÊM FRONT) =====
 
         private Panel CreateUltrasonicPanel()
         {
@@ -298,7 +298,10 @@ namespace RobotControlSystem.Forms
 
             int y = 30;
 
-            // ⭐ ĐÃ BỎ "🔵 Front:"
+            // ⭐ THÊM "🔵 Front:"
+            CreateSensorDisplay(_grpUltrasonic, "🔵 Front:", "lbl_US_Front", "0 mm", y);
+            y += 50;
+
             CreateSensorDisplay(_grpUltrasonic, "🔵 Left:", "lbl_US_Left", "0 mm", y);
             y += 50;
 
@@ -527,7 +530,7 @@ namespace RobotControlSystem.Forms
 
                     if (irData == null || irData.Length < 33) return;
 
-                    // Parse all sensor data (ĐÃ BỎ US_FRONT)
+                    // Parse all sensor data (ĐÃ THÊM US_FRONT)
                     var snapshot = new SensorData
                     {
                         RPM_M1 = (short)irData[0] / 10.0f,
@@ -542,6 +545,7 @@ namespace RobotControlSystem.Forms
                         MAG_X = (short)irData[23],
                         MAG_Y = (short)irData[24],
                         MAG_Z = (short)irData[25],
+                        US_Front = irData[33],  // ⭐ THÊM US_Front
                         US_Left = irData[31],
                         US_Right = irData[32]
                     };
@@ -565,7 +569,8 @@ namespace RobotControlSystem.Forms
 
         private void UpdateUI(SensorData data)
         {
-            // Update Ultrasonic (ĐÃ BỎ US_FRONT)
+            // Update Ultrasonic (ĐÃ THÊM US_FRONT)
+            UpdateLabel("lbl_US_Front", $"{data.US_Front} mm");  // ⭐ THÊM
             UpdateLabel("lbl_US_Left", $"{data.US_Left} mm");
             UpdateLabel("lbl_US_Right", $"{data.US_Right} mm");
 
@@ -615,7 +620,7 @@ namespace RobotControlSystem.Forms
             // Update Motor DataGrid
             _dgvMotors.Rows[0].Cells[1].Value = $"{data.RPM_M1:F1}";
             _dgvMotors.Rows[0].Cells[2].Value = $"{data.Encoder1}";
-            _dgvMotors.Rows[0].Cells[3].Value = $"{data.DistanceM1:F2}";
+            _dgvMotors.Rows[0].Cells[3].Value = $"{data.DistanceM2:F2}";
 
             _dgvMotors.Rows[1].Cells[1].Value = $"{data.RPM_M2:F1}";
             _dgvMotors.Rows[1].Cells[2].Value = $"{data.Encoder2}";

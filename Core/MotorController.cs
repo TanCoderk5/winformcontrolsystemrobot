@@ -18,6 +18,8 @@ namespace RobotControlSystem.Core
         private const ushort HR_M3_PWM = 2;
         private const ushort HR_M4_PWM = 3;
         private const ushort HR_ENABLE = 10;
+        private long _lastEnc1 = 0;
+        private long _lastEnc2 = 0;
 
         // PWM offset (ESP32 expects 0-2000, where 1000 = 0)
         private const int PWM_OFFSET = 1000;

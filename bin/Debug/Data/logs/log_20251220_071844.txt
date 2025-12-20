@@ -1,0 +1,23 @@
+[07:18:44.109] [INFO] Child forms will be loaded on demand
+[07:18:44.114] [OK] Main Panel initialized
+[07:18:44.119] [INFO] Connected to: TCP 192.168.1.150:1502 (Slave 1)
+[07:18:47.489] [DEBUG] Switched to tab: 🎮 MANUAL
+[07:18:47.588] [INFO] Motor scales applied: M1:1.00 M2:1.00 M3:1.25 M4:1.00
+[07:18:47.588] [INFO] Manual Control initialized
+[07:19:07.627] [DEBUG] Switched to tab: 📡 SENSORS
+[07:19:07.739] [INFO] Sensor Monitor initialized
+[07:19:08.881] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[07:19:08.941] [INFO] Auto Pilot initialized
+[07:19:25.381] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:19:25.396] [INFO] Main Panel closing...
+[07:19:25.543] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:19:25.560] [ERROR] ReadTimer error (attempt 1/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:19:25.775] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:19:25.781] [ERROR] ReadTimer error (attempt 2/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:19:25.793] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:19:25.803] [ERROR] ReadTimer error (attempt 1/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:19:25.807] [ERROR] ReadTimer error (attempt 1/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:19:25.876] [ERROR] ReadTimer error (attempt 1/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:19:25.934] [ERROR] ReadTimer error (attempt 2/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:19:25.964] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[07:19:26.044] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout

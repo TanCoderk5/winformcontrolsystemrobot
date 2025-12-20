@@ -149,19 +149,13 @@ namespace RobotControlSystem.Core
         private int _blindSpotCounter = 0;  // Đếm số lần phát hiện blind spot
 
         /// <summary>
-        /// Thuật toán Obstacle Avoidance - FIXED BLIND SPOT DETECTION
-        /// 2 cảm biến xoay góc → có vùng chết ở giữa
+        /// Thuật toán Obstacle Avoidance - CẬP NHẬT SỬ DỤNG 3 CẢM BIẾN (Left, Front, Right)
+        /// Với 3 cảm biến, không còn blind spot ở giữa!
         /// 
-        /// PHÁT HIỆN BLIND SPOT (vật cản thẳng trước):
-        /// - Cả 2 sensor đọc giá trị gần bằng nhau (chênh < 100mm)
-        /// - Cả 2 đang giảm dần (đang tiến gần vật cản)
-        /// - Cả 2 sensor < 800mm
-        /// → Vật cản ở GIỮA! Phải xử lý đặc biệt
-        /// 
-        /// Logic:
-        /// 1. Phát hiện BLIND SPOT → Quẹo mạnh sang 1 bên
-        /// 2. CẢ 2 sensor < 200mm → Lùi lại
-        /// 3. 1 sensor < 300mm → Quẹo MẠNH tránh
+        /// Logic ưu tiên:
+        /// 1. Phát hiện vật cản THẲNG TRƯỚC (Front < 300mm) → Xử lý khẩn cấp
+        /// 2. CẢ 3 sensor < 200mm → Lùi lại
+        /// 3. Front + 1 bên < 300mm → Quẹo MẠNH sang bên an toàn
         /// 4. 1 sensor < 600mm → Điều chỉnh hướng
         /// 5. Clear → Đi thẳng
         /// </summary>
@@ -171,142 +165,160 @@ namespace RobotControlSystem.Core
             _motorController.SetEnable(true);
 
             ushort left = sensor.US_Left;
+            ushort front = sensor.US_Front;   // ⭐ THÊM cảm biến trước
             ushort right = sensor.US_Right;
 
             string decision = "";
 
             // 2. Xử lý timeout (0 = không phát hiện = xa)
             int leftDist = (left == 0) ? 9999 : left;
+            int frontDist = (front == 0) ? 9999 : front;  // ⭐ THÊM
             int rightDist = (right == 0) ? 9999 : right;
 
-            // 3. ⭐ PHÁT HIỆN BLIND SPOT (vật cản thẳng trước mặt)
-            // Điều kiện:
-            // - Cả 2 sensor đọc gần bằng nhau (diff < 100mm)
-            // - Cả 2 đang giảm dần (approaching obstacle)
-            // - Cả 2 trong vùng < 800mm
-            int diff = Math.Abs(leftDist - rightDist);
-            bool isApproaching = (leftDist < _prevLeftDist - 20) && (rightDist < _prevRightDist - 20);
-            bool bothInRange = (leftDist < 800 && rightDist < 800);
-            bool valuesClose = (diff < 100);
-
-            if (valuesClose && bothInRange && isApproaching)
+            // 3. ⭐ PRIORITY 0: VẬT CẢN THẲNG TRƯỚC (Front < 300mm) - KHẨN CẤP!
+            if (frontDist < 300)
             {
-                _blindSpotCounter++;
-            }
-            else
-            {
-                _blindSpotCounter = Math.Max(0, _blindSpotCounter - 1);  // Giảm dần nếu không còn blind spot
-            }
-
-            // 4. Lưu giá trị hiện tại để so sánh lần sau
-            _prevLeftDist = leftDist;
-            _prevRightDist = rightDist;
-
-            // 5. ⭐ PRIORITY 0: BLIND SPOT DETECTED (vật cản thẳng trước)
-            if (_blindSpotCounter >= 3)  // Phát hiện 3 lần liên tiếp → chắc chắn có blind spot
-            {
-                // Quẹo mạnh sang 1 bên (ưu tiên bên nào rộng hơn một chút)
-                if (leftDist >= rightDist)
+                // Kiểm tra 2 bên để quyết định hướng quẹo
+                if (leftDist > rightDist + 100)
                 {
+                    // Bên trái rộng hơn → quẹo trái
                     _motorController.TurnLeft(OA_TurnSpeed);
-                    decision = $"⚠️ BLIND SPOT! Turn LEFT (L:{left}≈R:{right})";
+                    decision = $"🚨 FRONT BLOCKED! Turn LEFT (F:{front} L:{left} > R:{right})";
+                }
+                else if (rightDist > leftDist + 100)
+                {
+                    // Bên phải rộng hơn → quẹo phải
+                    _motorController.TurnRight(OA_TurnSpeed);
+                    decision = $"🚨 FRONT BLOCKED! Turn RIGHT (F:{front} R:{right} > L:{left})";
+                }
+                else if (leftDist < 200 && rightDist < 200)
+                {
+                    // Cả 2 bên đều kẹt → lùi lại
+                    _motorController.MoveBackward(OA_BaseSpeed);
+                    decision = $"⛔ TRAPPED! Backing up (F:{front} L:{left} R:{right})";
                 }
                 else
                 {
-                    _motorController.TurnRight(OA_TurnSpeed);
-                    decision = $"⚠️ BLIND SPOT! Turn RIGHT (L:{left}≈R:{right})";
-                }
-
-                _blindSpotCounter = 0;  // Reset counter sau khi xử lý
-            }
-            // 6. PRIORITY 1: CẢ 2 BÊN ĐỀU RẤT GẦN (<200mm)
-            else if (leftDist < 200 && rightDist < 200)
-            {
-                _motorController.MoveBackward(OA_BaseSpeed);
-                decision = $"⛔ DEAD END! Backing up (L:{left} R:{right})";
-                _blindSpotCounter = 0;  // Reset counter
-            }
-            // 7. PRIORITY 2: MỘT BÊN RẤT GẦN (<300mm)
-            else if (leftDist < 300 || rightDist < 300)
-            {
-                int sideDiff = Math.Abs(leftDist - rightDist);
-
-                if (leftDist < rightDist)
-                {
-                    // Vật cản bên trái → quẹo phải
-                    if (sideDiff > 150)
+                    // Quẹo sang bên nào có khoảng trống hơn (dù chỉ 1 chút)
+                    if (leftDist >= rightDist)
+                    {
+                        _motorController.TurnLeft(OA_TurnSpeed);
+                        decision = $"⚠️ FRONT! Turn LEFT (F:{front} L:{left}≥R:{right})";
+                    }
+                    else
                     {
                         _motorController.TurnRight(OA_TurnSpeed);
-                        decision = $"➡️ SHARP RIGHT - avoid left (L:{left} << R:{right})";
+                        decision = $"⚠️ FRONT! Turn RIGHT (F:{front} R:{right}>L:{left})";
+                    }
+                }
+            }
+            // 4. PRIORITY 1: CẢ 3 BÊN ĐỀU RẤT GẦN (<200mm) - DEAD END
+            else if (leftDist < 200 && frontDist < 200 && rightDist < 200)
+            {
+                _motorController.MoveBackward(OA_BaseSpeed);
+                decision = $"⛔ DEAD END! Backing up (L:{left} F:{front} R:{right})";
+            }
+            // 5. PRIORITY 2: 2 TRONG 3 CẢM BIẾN < 300mm
+            else if ((leftDist < 300 && frontDist < 300) ||
+                     (frontDist < 300 && rightDist < 300) ||
+                     (leftDist < 300 && rightDist < 300))
+            {
+                // Tìm hướng an toàn nhất (sensor có giá trị lớn nhất)
+                if (leftDist >= frontDist && leftDist >= rightDist)
+                {
+                    _motorController.TurnLeft(OA_TurnSpeed);
+                    decision = $"↩️ SHARP LEFT (L:{left} > F:{front},R:{right})";
+                }
+                else if (rightDist >= frontDist && rightDist >= leftDist)
+                {
+                    _motorController.TurnRight(OA_TurnSpeed);
+                    decision = $"↪️ SHARP RIGHT (R:{right} > F:{front},L:{left})";
+                }
+                else
+                {
+                    // Front rộng nhất nhưng vẫn < 300mm → giảm tốc đi thẳng
+                    _motorController.MoveForward(OA_BaseSpeed / 2);
+                    decision = $"⬆️ SLOW FORWARD (F:{front} > L:{left},R:{right})";
+                }
+            }
+            // 6. PRIORITY 3: 1 CẢM BIẾN < 300mm
+            else if (leftDist < 300 || frontDist < 300 || rightDist < 300)
+            {
+                if (frontDist < 300)
+                {
+                    // Front gần → quẹo sang bên rộng hơn
+                    if (leftDist > rightDist)
+                    {
+                        _motorController.ArcLeft(OA_BaseSpeed, OA_BaseSpeed / 2);
+                        decision = $"↖️ ARC LEFT (F:{front} L:{left} > R:{right})";
                     }
                     else
                     {
                         _motorController.ArcRight(OA_BaseSpeed, OA_BaseSpeed / 2);
-                        decision = $"↗️ TURN RIGHT (L:{left} < R:{right})";
+                        decision = $"↗️ ARC RIGHT (F:{front} R:{right} > L:{left})";
                     }
+                }
+                else if (leftDist < 300)
+                {
+                    // Vật cản bên trái → quẹo phải
+                    _motorController.ArcRight(OA_BaseSpeed, OA_BaseSpeed / 2);
+                    decision = $"↗️ AVOID LEFT (L:{left} F:{front} R:{right})";
+                }
+                else // rightDist < 300
+                {
+                    // Vật cản bên phải → quẹo trái
+                    _motorController.ArcLeft(OA_BaseSpeed, OA_BaseSpeed / 2);
+                    decision = $"↖️ AVOID RIGHT (R:{right} F:{front} L:{left})";
+                }
+            }
+            // 7. PRIORITY 4: WARNING ZONE (300-600mm)
+            else if (leftDist < 600 || frontDist < 600 || rightDist < 600)
+            {
+                if (frontDist < 600)
+                {
+                    // Front trong warning zone → giảm tốc
+                    _motorController.MoveForward(OA_BaseSpeed * 2 / 3);
+                    decision = $"⚠️ SLOW (F:{front} warning)";
                 }
                 else
                 {
-                    // Vật cản bên phải → quẹo trái
-                    if (sideDiff > 150)
+                    // Chỉ 1 bên trong warning → điều chỉnh nhẹ
+                    if (leftDist < rightDist - 100)
                     {
-                        _motorController.TurnLeft(OA_TurnSpeed);
-                        decision = $"⬅️ SHARP LEFT - avoid right (L:{left} >> R:{right})";
+                        _motorController.ArcRight(OA_BaseSpeed, OA_BaseSpeed / 4);
+                        decision = $"↗️ ADJUST RIGHT (L:{left} < R:{right})";
+                    }
+                    else if (rightDist < leftDist - 100)
+                    {
+                        _motorController.ArcLeft(OA_BaseSpeed, OA_BaseSpeed / 4);
+                        decision = $"↖️ ADJUST LEFT (R:{right} < L:{left})";
                     }
                     else
                     {
-                        _motorController.ArcLeft(OA_BaseSpeed, OA_BaseSpeed / 2);
-                        decision = $"↖️ TURN LEFT (L:{left} > R:{right})";
+                        _motorController.MoveForward(OA_BaseSpeed);
+                        decision = $"⬆️ FORWARD (L:{left} F:{front} R:{right})";
                     }
                 }
-                _blindSpotCounter = 0;  // Reset counter
             }
-            // 8. PRIORITY 3: WARNING ZONE (300-600mm)
-            else if (leftDist < 600 || rightDist < 600)
-            {
-                // Điều chỉnh nhẹ về phía có khoảng trống hơn
-                if (leftDist > rightDist + 100)
-                {
-                    _motorController.ArcLeft(OA_BaseSpeed, OA_BaseSpeed / 4);
-                    decision = $"↖️ ADJUST LEFT (L:{left} > R:{right})";
-                }
-                else if (rightDist > leftDist + 100)
-                {
-                    _motorController.ArcRight(OA_BaseSpeed, OA_BaseSpeed / 4);
-                    decision = $"↗️ ADJUST RIGHT (R:{right} > L:{left})";
-                }
-                else
-                {
-                    // Gần bằng nhau → giảm tốc, có thể là blind spot
-                    _motorController.MoveForward(OA_BaseSpeed * 2 / 3);
-                    decision = $"⬆️ SLOW FORWARD - possible blind spot (L:{left} ≈ R:{right})";
-                }
-            }
-            // 9. PRIORITY 4: FAR WARNING (600-1000mm)
-            else if (leftDist < 1000 || rightDist < 1000)
+            // 8. PRIORITY 5: FAR WARNING (600-1000mm)
+            else if (leftDist < 1000 || frontDist < 1000 || rightDist < 1000)
             {
                 _motorController.MoveForward(OA_BaseSpeed * 4 / 5);
-
-                string trend = "";
-                if (Math.Abs(leftDist - rightDist) > 200)
-                {
-                    trend = leftDist > rightDist ? " (favor left)" : " (favor right)";
-                }
-
-                decision = $"⬆️ FORWARD - obstacle ahead (L:{left} R:{right}){trend}";
+                decision = $"⬆️ FORWARD - obstacle ahead (L:{left} F:{front} R:{right})";
             }
-            // 10. ALL CLEAR
+            // 9. ALL CLEAR
             else
             {
                 _motorController.MoveForward(OA_BaseSpeed);
 
                 string lStr = (left == 0) ? "CLEAR" : $"{left}mm";
+                string fStr = (front == 0) ? "CLEAR" : $"{front}mm";  // ⭐ THÊM
                 string rStr = (right == 0) ? "CLEAR" : $"{right}mm";
 
-                decision = $"⬆️ FULL SPEED (L:{lStr} R:{rStr})";
+                decision = $"⬆️ FULL SPEED (L:{lStr} F:{fStr} R:{rStr})";  // ⭐ THÊM
             }
 
-            // 11. Raise event
+            // 10. Raise event
             DecisionMade?.Invoke(this, new AutoPilotDecisionEventArgs
             {
                 Mode = "OBSTACLE_AVOIDANCE",
@@ -316,6 +328,10 @@ namespace RobotControlSystem.Core
                 SensorData = sensor
             });
         }
+
+        // ⭐ LƯU Ý: XÓA CODE CŨ VỀ BLIND SPOT DETECTION
+        // Không cần nữa vì đã có cảm biến Front!
+        // Xóa các biến: _prevLeftDist, _prevRightDist, _blindSpotCounter
 
         // ===== WALL FOLLOWER =====
 

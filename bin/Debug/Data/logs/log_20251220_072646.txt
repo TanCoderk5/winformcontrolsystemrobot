@@ -1,0 +1,283 @@
+[07:26:46.782] [INFO] Child forms will be loaded on demand
+[07:26:46.791] [OK] Main Panel initialized
+[07:26:46.796] [INFO] Connected to: TCP 192.168.1.150:1502 (Slave 1)
+[07:26:48.143] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[07:26:48.200] [INFO] Auto Pilot initialized
+[07:26:48.360] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:48.548] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:48.553] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:48.557] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:48.597] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:48.603] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:48.644] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:48.691] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:48.899] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:48.906] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:48.947] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:48.957] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:48.981] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:49.029] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:49.247] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:49.256] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:49.294] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:49.303] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:49.312] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:49.366] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:49.425] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:49.630] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:49.644] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:49.660] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:49.707] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:49.720] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:49.761] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:49.951] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:49.956] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:49.972] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:50.002] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:50.007] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:50.083] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:50.341] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:50.377] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:50.384] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:50.453] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:50.463] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:50.468] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:50.676] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:50.682] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:50.695] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:50.734] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:50.739] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:50.745] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:50.780] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:51.014] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:51.029] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:51.054] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:51.068] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:51.076] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:51.115] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:51.153] [DEBUG] Switched to tab: 📊 DASHBOARD
+[07:26:51.353] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:51.385] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:51.395] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:51.435] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:51.498] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:51.731] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:51.741] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:51.745] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:51.784] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:51.791] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:51.831] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:51.875] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:52.078] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:52.085] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:52.162] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:52.168] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:52.195] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:52.329] [DEBUG] Switched to tab: 🎮 MANUAL
+[07:26:52.426] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:52.438] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:52.472] [INFO] Motor scales applied: M1:1.00 M2:1.00 M3:1.25 M4:1.00
+[07:26:52.477] [INFO] Manual Control initialized
+[07:26:52.541] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:52.618] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:52.796] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:52.828] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:52.839] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:52.916] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:52.923] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:52.928] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:53.111] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:53.173] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:53.181] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:53.185] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:53.232] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:53.242] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:53.267] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:53.287] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:53.299] [DEBUG] Switched to tab: 📡 SENSORS
+[07:26:53.373] [INFO] Sensor Monitor initialized
+[07:26:53.452] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:53.498] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:53.510] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:53.541] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:53.581] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:53.592] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:53.639] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:53.812] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:53.854] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:53.860] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:53.867] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:53.933] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:53.968] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:53.980] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:53.983] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:54.087] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[07:26:54.184] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:54.193] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:54.206] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:54.216] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:54.222] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:54.349] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:54.349] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:54.408] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:54.415] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:54.574] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:54.574] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:54.649] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:54.649] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:54.662] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:54.671] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:54.674] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:54.899] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:54.910] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:54.955] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:54.982] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:54.988] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:54.994] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[07:26:55.005] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:55.018] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:55.062] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:55.219] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:55.240] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:55.283] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:55.301] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:55.310] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:55.326] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:55.331] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:55.443] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:55.590] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:55.618] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[07:26:55.630] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:55.671] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:55.712] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[07:26:55.720] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:55.724] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:55.729] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:55.927] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:55.974] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:56.004] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[07:26:56.011] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[07:26:56.015] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:56.032] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:56.098] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:56.102] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:56.245] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[07:26:56.267] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[07:26:56.275] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[07:26:56.344] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:56.365] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:56.374] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:56.386] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:56.400] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:56.466] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:56.501] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[07:26:56.565] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[07:26:56.579] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[07:26:56.589] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[07:26:56.610] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:56.638] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:56.649] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:56.691] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:56.723] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:56.740] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[07:26:56.748] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:56.797] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:56.836] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:57.025] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:57.053] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:57.053] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[07:26:57.061] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[07:26:57.077] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:57.122] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:57.132] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:57.141] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:57.276] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[07:26:57.305] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[07:26:57.315] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:57.323] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:57.402] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:57.407] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[07:26:57.449] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:57.453] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:57.462] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:57.721] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:57.755] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:57.758] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[07:26:57.765] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[07:26:57.770] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:57.803] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:57.840] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:57.983] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[07:26:58.017] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:58.029] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:58.046] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[07:26:58.056] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:58.048] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[07:26:58.076] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:58.082] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:58.121] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:58.138] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:58.143] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:58.149] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:58.154] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:58.408] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:58.444] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[07:26:58.452] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:58.455] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[07:26:58.462] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:58.478] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:58.570] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:58.577] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:58.709] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:58.741] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:58.755] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:58.781] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:58.829] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:58.875] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:58.882] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[07:26:58.887] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:58.895] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:58.954] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[07:26:59.125] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:59.137] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:59.147] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[07:26:59.157] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:59.168] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:59.187] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:59.188] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:59.240] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:59.408] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:59.427] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:59.459] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:59.478] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[07:26:59.495] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[07:26:59.506] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:59.515] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:59.550] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:59.580] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:26:59.796] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:59.803] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:59.849] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:59.854] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[07:26:59.884] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[07:26:59.913] [ERROR] Read error: Index was outside the bounds of the array.
+[07:26:59.924] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:26:59.930] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:27:00.117] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:27:00.128] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[07:27:00.145] [ERROR] Read error: Index was outside the bounds of the array.
+[07:27:00.160] [ERROR] ReadTimer error (attempt 2/2): Index was outside the bounds of the array.
+[07:27:00.197] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[07:27:00.201] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:27:00.205] [INFO] Main Panel closing...
+[07:27:00.223] [ERROR] Read error: Index was outside the bounds of the array.
+[07:27:00.575] [ERROR] Read error: Index was outside the bounds of the array.
+[07:27:00.579] [ERROR] Read error: Index was outside the bounds of the array.
+[07:27:00.623] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:27:00.660] [ERROR] Read error: Index was outside the bounds of the array.
+[07:27:00.666] [ERROR] Read error: Index was outside the bounds of the array.
+[07:27:00.742] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[07:27:00.786] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[07:27:00.821] [ERROR] ReadTimer error (attempt 1/2): Index was outside the bounds of the array.
+[07:27:00.833] [ERROR] Read error: Index was outside the bounds of the array.
+[07:27:00.878] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout

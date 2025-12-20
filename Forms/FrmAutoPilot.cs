@@ -150,12 +150,10 @@ namespace RobotControlSystem.Forms
                 DropDownStyle = ComboBoxStyle.DropDownList
             };
             _cboMode.Items.AddRange(new object[] {
-        "🛤️ LINE FOLLOWER",
-
-        "🚧 OBSTACLE AVOIDANCE",
-
-        "🧱 WALL FOLLOWER (Left)"
-    });
+                "🛤️ LINE FOLLOWER",
+                "🚧 OBSTACLE AVOIDANCE",
+                "🧱 WALL FOLLOWER (Left)"
+            });
             _cboMode.SelectedIndex = 0;
             _cboMode.SelectedIndexChanged += CboMode_SelectedIndexChanged;
             panel.Controls.Add(_cboMode);
@@ -327,12 +325,12 @@ namespace RobotControlSystem.Forms
             };
             _feedbackPanel.Controls.Add(_lblDecision);
 
-            // ===== 2. SENSOR VALUES LABEL (ĐÃ BỎ US_FRONT) =====
+            // ===== 2. SENSOR VALUES LABEL (ĐÃ THÊM US_FRONT) =====
             _lblSensorValues = new Label
             {
                 Text = "Sensor Values:\n" +
                        "LDR Left: ---  |  LDR Right: ---\n" +
-                       "US Left: ---  |  US Right: ---",
+                       "US Left: ---  |  US Front: ---  |  US Right: ---",
                 Location = new Point(20, 120),
                 Size = new Size(_feedbackPanel.Width - 40, 100),
                 Font = new Font("Consolas", 11),
@@ -354,11 +352,11 @@ namespace RobotControlSystem.Forms
             };
             _feedbackPanel.Controls.Add(lblStatus);
 
-            // ===== 4. SENSOR STATUS LABEL (ĐÃ BỎ FRONT) =====
+            // ===== 4. SENSOR STATUS LABEL (ĐÃ THÊM FRONT) =====
             var lblSensorStatus = new Label
             {
                 Name = "lblSensorStatus",
-                Text = "Sensor Status:\nLeft: ⚪ ---  |  Right: ⚪ ---",
+                Text = "Sensor Status:\nLeft: ⚪ ---  |  Front: ⚪ ---  |  Right: ⚪ ---",
                 Location = new Point(20, 300),
                 Size = new Size(_feedbackPanel.Width - 40, 60),
                 Font = new Font("Segoe UI", 10),
@@ -549,7 +547,7 @@ namespace RobotControlSystem.Forms
         {
             Task.Run(() =>
             {
-                int maxRetries = 2; // Retry tối đa 2 lần
+                int maxRetries = 2;
                 int retryCount = 0;
 
                 while (retryCount < maxRetries)
@@ -558,16 +556,14 @@ namespace RobotControlSystem.Forms
                     {
                         ushort[] irData;
 
-                        // ⭐ Thêm timeout cho Modbus read
                         var readTask = Task.Run(() =>
                         {
                             lock (_modbusLock)
                             {
-                                return _modbusManager.ReadInputRegisters(0, 33);
+                                return _modbusManager.ReadInputRegisters(0, 34);
                             }
                         });
 
-                        // Wait tối đa 200ms
                         if (readTask.Wait(200))
                         {
                             irData = readTask.Result;
@@ -582,7 +578,7 @@ namespace RobotControlSystem.Forms
                             throw new Exception("Invalid data length");
                         }
 
-                        // ===== CẬP NHẬT SENSOR DATA =====
+                        // ===== CẬP NHẬT SENSOR DATA (ĐÃ THÊM US_FRONT) =====
                         lock (_sensorData)
                         {
                             _sensorData.LDR_Left = irData[10];
@@ -590,21 +586,23 @@ namespace RobotControlSystem.Forms
                             _sensorData.LDR_Diff = _sensorData.LDR_Left - _sensorData.LDR_Right;
 
                             _sensorData.US_Left = irData[31];
+                            _sensorData.US_Front = irData[33]; 
                             _sensorData.US_Right = irData[32];
 
                             _sensorData.RPM_M1 = (short)irData[0] / 10.0f;
                             _sensorData.RPM_M2 = (short)irData[1] / 10.0f;
                         }
 
-                        // ===== VALIDATE DỮ LIỆU =====
+                        // ===== VALIDATE DỮ LIỆU (ĐÃ THÊM US_FRONT) =====
                         bool hasInvalidData = false;
 
                         // Ultrasonic range: 20mm - 4000mm, 0 = timeout (OK)
                         if ((_sensorData.US_Left > 0 && _sensorData.US_Left > 4000) ||
+                            (_sensorData.US_Front > 0 && _sensorData.US_Front > 4000) ||  // ⭐ THÊM
                             (_sensorData.US_Right > 0 && _sensorData.US_Right > 4000))
                         {
                             hasInvalidData = true;
-                            _logger.Warning($"Invalid US data: L={_sensorData.US_Left} R={_sensorData.US_Right}");
+                            _logger.Warning($"Invalid US data: L={_sensorData.US_Left} F={_sensorData.US_Front} R={_sensorData.US_Right}");
                         }
 
                         // LDR range: 0 - 4095 (12-bit ADC)
@@ -614,21 +612,21 @@ namespace RobotControlSystem.Forms
                             _logger.Warning($"Invalid LDR data: L={_sensorData.LDR_Left} R={_sensorData.LDR_Right}");
                         }
 
-                        // ===== DEBUG LOG =====
+                        // ===== DEBUG LOG (ĐÃ THÊM US_FRONT) =====
                         if (_isRunning && !_isPaused)
                         {
-                            _logger.Info($"[SENSOR] US: L={_sensorData.US_Left} R={_sensorData.US_Right} | " +
+                            _logger.Info($"[SENSOR] US: L={_sensorData.US_Left} F={_sensorData.US_Front} R={_sensorData.US_Right} | " +
                                        $"LDR: L={_sensorData.LDR_Left} R={_sensorData.LDR_Right} Diff={_sensorData.LDR_Diff}");
                         }
 
-                        // ===== UPDATE UI =====
+                        // ===== UPDATE UI (ĐÃ THÊM US_FRONT) =====
                         this.Invoke((Action)(() =>
                         {
                             // Update sensor values label
                             _lblSensorValues.Text =
                                 $"Sensor Values:\n" +
                                 $"LDR Left: {_sensorData.LDR_Left}  |  LDR Right: {_sensorData.LDR_Right}  |  Diff: {_sensorData.LDR_Diff}\n" +
-                                $"US Left: {_sensorData.US_Left}mm  |  US Right: {_sensorData.US_Right}mm\n" +
+                                $"US Left: {_sensorData.US_Left}mm  |  US Front: {_sensorData.US_Front}mm  |  US Right: {_sensorData.US_Right}mm\n" +
                                 $"RPM: M1={_sensorData.RPM_M1:F1}  M2={_sensorData.RPM_M2:F1}";
 
                             // Update sensor status with color coding
@@ -636,17 +634,16 @@ namespace RobotControlSystem.Forms
                             if (lblStatus != null)
                             {
                                 string leftStatus = GetSensorStatus(_sensorData.US_Left);
+                                string frontStatus = GetSensorStatus(_sensorData.US_Front);  // ⭐ THÊM
                                 string rightStatus = GetSensorStatus(_sensorData.US_Right);
 
                                 lblStatus.Text = $"Sensor Status:\n" +
-                                                $"Left: {leftStatus}  |  Right: {rightStatus}";
+                                                $"Left: {leftStatus}  |  Front: {frontStatus}  |  Right: {rightStatus}";
 
-                                // Đổi màu label nếu có dữ liệu không hợp lệ
                                 lblStatus.ForeColor = hasInvalidData ? Color.Red : Color.Cyan;
                             }
                         }));
 
-                        // ✅ Success - break retry loop
                         break;
                     }
                     catch (TimeoutException tex)
@@ -664,7 +661,7 @@ namespace RobotControlSystem.Forms
                         }
                         else
                         {
-                            Thread.Sleep(20); // Wait 20ms trước khi retry
+                            Thread.Sleep(20);
                         }
                     }
                     catch (Exception ex)
@@ -674,7 +671,6 @@ namespace RobotControlSystem.Forms
 
                         if (retryCount >= maxRetries)
                         {
-                            // Nếu lỗi Modbus → có thể mất kết nối
                             if (ex.Message.Contains("Modbus") || ex.Message.Contains("timeout"))
                             {
                                 this.Invoke((Action)(() =>
@@ -699,13 +695,6 @@ namespace RobotControlSystem.Forms
 
             try
             {
-                // Safety check first
-                /*      if (!_autoPilotEngine.SafetyCheck(_sensorData))
-                      {
-                          BtnStop_Click(null, null);
-                          return;
-                      }     */
-
                 // Execute auto pilot algorithm
                 switch (_currentMode)
                 {
@@ -745,6 +734,7 @@ namespace RobotControlSystem.Forms
                 statusLabel.Text = $"Status: Active | Speeds: L={e.LeftSpeed} R={e.RightSpeed}";
             }
         }
+
         // ===== HELPER METHODS =====
 
         private string GetSensorStatus(ushort distance)

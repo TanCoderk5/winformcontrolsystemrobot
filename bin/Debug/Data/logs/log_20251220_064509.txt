@@ -1,0 +1,119 @@
+[06:45:09.084] [INFO] Child forms will be loaded on demand
+[06:45:09.090] [OK] Main Panel initialized
+[06:45:09.096] [INFO] Connected to: TCP 192.168.1.150:1502 (Slave 1)
+[06:45:10.621] [DEBUG] Switched to tab: 🎮 MANUAL
+[06:45:10.704] [INFO] Motor scales applied: M1:1.00 M2:1.00 M3:1.25 M4:1.00
+[06:45:10.706] [INFO] Manual Control initialized
+[06:45:15.141] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[06:45:15.341] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:45:15.693] [DEBUG] Motor: M1=200 M2=200 M3=250 M4=200
+[06:45:16.106] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:45:17.092] [DEBUG] Motor: M1=-200 M2=-200 M3=-250 M4=-200
+[06:45:17.482] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:45:18.585] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[06:45:19.730] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:45:20.397] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[06:45:20.533] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:45:20.582] [DEBUG] Motor: M1=180 M2=-180 M3=225 M4=-180
+[06:45:20.956] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:45:22.979] [DEBUG] Motor: M1=-180 M2=180 M3=-225 M4=180
+[06:45:23.173] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:45:25.079] [DEBUG] Switched to tab: 📡 SENSORS
+[06:45:25.146] [INFO] Sensor Monitor initialized
+[06:45:28.321] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[06:45:28.375] [INFO] Auto Pilot initialized
+[06:45:37.293] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:37.394] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:37.505] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:37.550] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:37.620] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:37.645] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:37.717] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:37.763] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:37.852] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:37.874] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:37.980] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:38.100] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:38.604] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:38.718] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:38.751] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:38.779] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:38.796] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:38.827] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:38.836] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:38.926] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:38.984] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:39.022] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:39.034] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:39.044] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:39.050] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:39.054] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:39.065] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:39.165] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:39.173] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:39.243] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:39.305] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:39.310] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:39.386] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:39.417] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:39.432] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:39.466] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:39.478] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:39.545] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:39.589] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:39.623] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:39.687] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:39.719] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:39.748] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:39.784] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:39.813] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:39.827] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:39.931] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:39.993] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:40.039] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:40.054] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:40.153] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:40.187] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:40.262] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:40.274] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:40.392] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:40.405] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:40.504] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:40.533] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:40.661] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:40.733] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:40.773] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:40.806] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:40.918] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:40.946] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:40.981] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:41.047] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:41.054] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:41.201] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:41.212] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:41.237] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:41.300] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:41.382] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:41.466] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:41.494] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:41.558] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:41.620] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:41.716] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:41.775] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:41.793] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:41.891] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:42.005] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:42.019] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:42.154] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:42.180] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:42.227] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:42.242] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:42.461] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:42.492] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:42.502] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:42.753] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:43.545] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:43.792] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[06:45:45.341] [ERROR] Read error: Response was not of expected transaction ID. Expected 613, received 612.
+[06:45:45.544] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:45:45.797] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout

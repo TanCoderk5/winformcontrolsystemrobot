@@ -1,0 +1,68 @@
+[06:46:14.922] [INFO] Child forms will be loaded on demand
+[06:46:14.930] [OK] Main Panel initialized
+[06:46:14.934] [INFO] Connected to: TCP 192.168.1.150:1502 (Slave 1)
+[06:46:15.926] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[06:46:15.988] [INFO] Auto Pilot initialized
+[06:46:26.481] [DEBUG] Switched to tab: ⚙️ CONFIG
+[06:46:27.231] [DEBUG] Switched to tab: 📡 SENSORS
+[06:46:27.294] [INFO] Sensor Monitor initialized
+[06:46:34.554] [DEBUG] Motor: M1=0 M2=0 M3=0 M4=0
+[06:46:34.566] [INFO] Main Panel closing...
+[06:46:34.680] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:34.703] [ERROR] ReadTimer error (attempt 1/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:34.747] [ERROR] ReadTimer error (attempt 2/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:34.760] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:34.769] [ERROR] ReadTimer error (attempt 1/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:34.837] [ERROR] ReadTimer error (attempt 2/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:34.870] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:34.877] [ERROR] ReadTimer error (attempt 1/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:34.950] [ERROR] ReadTimer error (attempt 2/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:34.980] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:34.985] [ERROR] ReadTimer error (attempt 1/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:35.019] [ERROR] ReadTimer error (attempt 2/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:35.096] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:35.150] [ERROR] ReadTimer error (attempt 1/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:35.291] [ERROR] ReadTimer error (attempt 2/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:35.328] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:35.393] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:46:35.449] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:35.456] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:35.473] [ERROR] ReadTimer error (attempt 1/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:35.586] [ERROR] ReadTimer error (attempt 2/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:35.597] [ERROR] ReadTimer error (attempt 2/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:35.610] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:35.618] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:46:35.657] [ERROR] ReadTimer error (attempt 1/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:35.664] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:35.669] [ERROR] ReadTimer error (attempt 1/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:35.677] [ERROR] ReadTimer error (attempt 2/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:35.807] [ERROR] ReadTimer error (attempt 2/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:35.807] [ERROR] ReadTimer error (attempt 2/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:35.818] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:35.846] [ERROR] ReadTimer error (attempt 1/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:35.894] [ERROR] ReadTimer error (attempt 1/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:35.999] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:36.059] [ERROR] ReadTimer error (attempt 2/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:36.072] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:36.116] [ERROR] ReadTimer error (attempt 2/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:36.154] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:46:36.159] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:36.217] [ERROR] ReadTimer error (attempt 1/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:36.229] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:36.261] [ERROR] ReadTimer error (attempt 1/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:36.271] [ERROR] ReadTimer error (attempt 2/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:36.357] [ERROR] ReadTimer error (attempt 2/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:36.364] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:36.372] [ERROR] ReadTimer error (attempt 1/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:36.372] [ERROR] ReadTimer error (attempt 2/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:36.420] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:36.428] [ERROR] ReadTimer error (attempt 1/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:36.434] [ERROR] ReadTimer error (attempt 2/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:36.477] [ERROR] ReadTimer error (attempt 2/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:36.537] [ERROR] Read error: Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:36.541] [ERROR] ReadTimer error (attempt 1/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:36.601] [ERROR] ReadTimer error (attempt 2/2): Invoke or BeginInvoke cannot be called on a control until the window handle has been created.
+[06:46:36.814] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:46:36.932] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:46:37.041] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[06:46:37.058] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout

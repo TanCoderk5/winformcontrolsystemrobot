@@ -1,0 +1,6 @@
+[06:44:58.483] [INFO] Application started
+[06:44:58.491] [INFO] Log file: C:\ROTBOT CAR\RobotControlSystem\bin\Debug\Data\logs\log_20251220_064458.txt
+[06:44:58.494] [INFO] Found 5 COM port(s)
+[06:45:07.113] [INFO] Attempting TCP connection to 192.168.1.150:1502...
+[06:45:07.234] [OK] TCP connection established!
+[06:45:09.107] [INFO] Control Panel opened

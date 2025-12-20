@@ -1,0 +1,15 @@
+[05:55:47.264] [INFO] Child forms will be loaded on demand
+[05:55:47.271] [OK] Main Panel initialized
+[05:55:47.274] [INFO] Connected to: TCP 192.168.1.150:1502 (Slave 1)
+[05:55:48.506] [DEBUG] Switched to tab: 🤖 AUTO PILOT
+[05:55:48.548] [INFO] Auto Pilot initialized
+[05:55:58.418] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[05:55:58.522] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[05:55:58.641] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[05:55:58.680] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[05:55:58.745] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[05:55:58.775] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[05:55:58.901] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[05:55:58.918] [WARN] ReadTimer timeout (attempt 1/2): Modbus read timeout
+[05:55:58.998] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout
+[05:55:59.190] [WARN] ReadTimer timeout (attempt 2/2): Modbus read timeout

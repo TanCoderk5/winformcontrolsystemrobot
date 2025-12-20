@@ -465,7 +465,7 @@ namespace RobotControlSystem.Forms
             }
         }
 
-        // ===== SENSOR SUMMARY PANEL =====
+        // ===== SENSOR SUMMARY PANEL (⭐ ĐÃ THÊM FRONT) =====
 
         private Panel CreateSensorSummaryPanel()
         {
@@ -497,20 +497,22 @@ namespace RobotControlSystem.Forms
 
             int y = 10;
 
-            // ⭐ ĐÃ BỎ "Front: ---mm"
+            // ⭐ ĐÃ THÊM "Front: ---mm"
             var lblUS = new Label
             {
-                Text = "🔵 Ultrasonic: OK\n   Left: ---mm\n   Right: ---mm",
+                Name = "lblUS",  // ⭐ Thêm Name để có thể update sau
+                Text = "🔵 Ultrasonic: OK\n   Left: ---mm\n   Front: ---mm\n   Right: ---mm",
                 Location = new Point(10, y),
-                Size = new Size(250, 60),
+                Size = new Size(250, 80),  // ⭐ Tăng height từ 60 lên 80
                 Font = new Font("Segoe UI", 9),
                 ForeColor = ColorScheme.TextSecondary
             };
             container.Controls.Add(lblUS);
-            y += 70;
+            y += 90;  // ⭐ Tăng spacing
 
             var lblLDR = new Label
             {
+                Name = "lblLDR",
                 Text = "💡 LDR: OK\n   Left: 0\n   Right: 0",
                 Location = new Point(10, y),
                 Size = new Size(250, 60),
@@ -522,6 +524,7 @@ namespace RobotControlSystem.Forms
 
             var lblIMU = new Label
             {
+                Name = "lblIMU",
                 Text = "🧭 IMU: OK\n   Pitch: 0°\n   Roll: 0°\n   Heading: 0°",
                 Location = new Point(10, y),
                 Size = new Size(250, 80),
@@ -570,7 +573,7 @@ namespace RobotControlSystem.Forms
             return panel;
         }
 
-        // ===== DATA UPDATE =====
+        // ===== DATA UPDATE (⭐ ĐÃ THÊM US_FRONT) =====
 
         private void ReadTimer_Tick(object sender, EventArgs e)
         {
@@ -581,16 +584,18 @@ namespace RobotControlSystem.Forms
                     ushort[] irData;
                     lock (_modbusLock)
                     {
-                        irData = _modbusManager.ReadInputRegisters(0, 33);
+                        // ⭐ ĐỌC 34 REGISTERS (bao gồm register 33)
+                        irData = _modbusManager.ReadInputRegisters(0, 34);
                     }
 
-                    if (irData == null || irData.Length < 33) return;
+                    if (irData == null || irData.Length < 34) return;
 
-                    // Parse data (ĐÃ BỎ US_FRONT)
+                    // Parse data (⭐ ĐÃ THÊM US_FRONT)
                     float rpm1 = (short)irData[0] / 10.0f;
                     float rpm2 = (short)irData[1] / 10.0f;
 
                     ushort usLeft = irData[31];
+                    ushort usFront = irData[33];   // ⭐ THÊM
                     ushort usRight = irData[32];
 
                     // Update history
@@ -600,10 +605,11 @@ namespace RobotControlSystem.Forms
                     if (_rpmM1History.Count > 100) _rpmM1History.Dequeue();
                     if (_rpmM2History.Count > 100) _rpmM2History.Dequeue();
 
-                    // Update sensor data (ĐÃ BỎ US_FRONT)
+                    // Update sensor data (⭐ ĐÃ THÊM US_FRONT)
                     _sensorData.RPM_M1 = rpm1;
                     _sensorData.RPM_M2 = rpm2;
                     _sensorData.US_Left = usLeft;
+                    _sensorData.US_Front = usFront;  // ⭐ THÊM
                     _sensorData.US_Right = usRight;
                     _sensorData.UpdateCalculations();
 
@@ -624,6 +630,8 @@ namespace RobotControlSystem.Forms
                 }
             });
         }
+
+        // ===== UPDATE UI (⭐ ĐÃ THÊM US_FRONT) =====
 
         private void UpdateUI()
         {
@@ -648,7 +656,18 @@ namespace RobotControlSystem.Forms
             _lblEnableStatus.Text = _sensorData.IsEnabled ? "⚡ Motor: Enabled" : "⚡ Motor: Disabled";
             _lblEnableStatus.ForeColor = _sensorData.IsEnabled ? ColorScheme.Success : ColorScheme.TextMuted;
 
-            // Check for warnings (vẫn có thể dùng HasDangerousObstacle vì nó đã được fix)
+            // ⭐ UPDATE SENSOR SUMMARY (ĐÃ THÊM FRONT)
+            var lblUS = this.Controls.Find("lblUS", true).FirstOrDefault() as Label;
+            if (lblUS != null)
+            {
+                string leftStr = (_sensorData.US_Left == 0) ? "TIMEOUT" : $"{_sensorData.US_Left}mm";
+                string frontStr = (_sensorData.US_Front == 0) ? "TIMEOUT" : $"{_sensorData.US_Front}mm";  // ⭐ THÊM
+                string rightStr = (_sensorData.US_Right == 0) ? "TIMEOUT" : $"{_sensorData.US_Right}mm";
+
+                lblUS.Text = $"🔵 Ultrasonic: OK\n   Left: {leftStr}\n   Front: {frontStr}\n   Right: {rightStr}";
+            }
+
+            // Check for warnings
             if (_sensorData.HasDangerousObstacle())
             {
                 AddEventLog($"⚠️ DANGER! Obstacle detected nearby", ColorScheme.Danger);

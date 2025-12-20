@@ -366,9 +366,9 @@ namespace RobotControlSystem.Forms
             sensorCardsPanel.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 33.33F));
             sensorCardsPanel.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 33.33F));
 
-            sensorCardsPanel.Controls.Add(CreateSensorCard("FRONT", "⬆️", ref _lblUSF), 0, 0);
-            sensorCardsPanel.Controls.Add(CreateSensorCard("LEFT", "⬅️", ref _lblUSL), 1, 0);
-            sensorCardsPanel.Controls.Add(CreateSensorCard("RIGHT", "➡️", ref _lblUSR), 2, 0);
+            sensorCardsPanel.Controls.Add(CreateSensorCard("LEFT", "⬅️", ref _lblUSL), 0, 0);   // ⭐ Trái
+            sensorCardsPanel.Controls.Add(CreateSensorCard("FRONT", "⬆️", ref _lblUSF), 1, 0);  // ⭐ Giữa
+            sensorCardsPanel.Controls.Add(CreateSensorCard("RIGHT", "➡️", ref _lblUSR), 2, 0);  // ⭐ Phải
 
             panel.Controls.Add(sensorCardsPanel);
 
@@ -655,7 +655,7 @@ namespace RobotControlSystem.Forms
 
                     this.Invoke((Action)(() =>
                     {
-                        _usFront = irData[30];
+                        _usFront = irData[33];
                         _usLeft = irData[31];
                         _usRight = irData[32];
 

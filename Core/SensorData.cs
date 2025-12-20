@@ -21,6 +21,7 @@ namespace RobotControlSystem.Core
 
         // ===== ULTRASONIC (chỉ còn trái và phải) =====
         public ushort US_Left { get; set; }  // mm
+        public ushort US_Front { get; set; } 
         public ushort US_Right { get; set; } // mm
 
         // ===== LDR (Light Sensors) =====
@@ -127,16 +128,17 @@ namespace RobotControlSystem.Core
 
         /// <summary>
         /// Kiểm tra có vật cản nguy hiểm không (< 150mm)
-        /// Chỉ check left và right sensor
+        /// Check cả 3 sensors: Left, Front, Right
         /// </summary>
         public bool HasDangerousObstacle()
         {
             // Chỉ coi là nguy hiểm khi sensor đọc được VÀ < 150mm
             // Bỏ qua sensor = 0 (lỗi đọc hoặc out of range)
             bool leftDanger = (US_Left > 0 && US_Left < 150);
+            bool frontDanger = (US_Front > 0 && US_Front < 150);  // ⭐ THÊM
             bool rightDanger = (US_Right > 0 && US_Right < 150);
 
-            return leftDanger || rightDanger;
+            return leftDanger || frontDanger || rightDanger;  // ⭐ THÊM frontDanger
         }
 
         /// <summary>
@@ -146,6 +148,7 @@ namespace RobotControlSystem.Core
         public bool HasWarningObstacle()
         {
             return (US_Left > 0 && US_Left < 800) ||
+                   (US_Front > 0 && US_Front < 800) ||  // THÊM
                    (US_Right > 0 && US_Right < 800);
         }
 
@@ -194,6 +197,7 @@ namespace RobotControlSystem.Core
                    "ACC_X,ACC_Y,ACC_Z," +
                    "MAG_X,MAG_Y,MAG_Z," +
                    "Pitch,Roll,Heading," +
+                   "US_Left,US_Front,US_Right," +
                    "Battery%,BatteryVoltage";
         }
 
@@ -204,5 +208,9 @@ namespace RobotControlSystem.Core
         {
             return (SensorData)this.MemberwiseClone();
         }
+
+
+
+
     }
 }
